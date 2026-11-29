@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "region": "CL",
- "updated": "2026-11-29T01:02:47Z",
+ "updated": "2026-11-29T08:51:40Z",
  "races": [
   {
    "course": "Chile",
@@ -151,7 +151,11 @@
     "RECHAZADO",
     "TRANSLUCIDO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -180,7 +184,11 @@
     "GRAN NONO",
     "GOOD PARTNER"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -203,7 +211,11 @@
     "LA FOULE",
     "PRIMA DANCER"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -230,7 +242,11 @@
     "MCCLANE",
     "VENTIDUE"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -258,7 +274,11 @@
     "ARCANGEL",
     "A MI MODO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -288,7 +308,11 @@
     "NARANJITA DULCE",
     "BLUE FOR EVER"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
