@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "region": "CL",
- "updated": "2026-11-28T19:47:03Z",
+ "updated": "2026-11-29T01:02:47Z",
  "races": [
   {
    "course": "Chile",
@@ -31,7 +31,11 @@
     "WILD DABBLER",
     "CIBELES"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -56,7 +60,11 @@
     "YO Y DIEZ MAS",
     "GOOD CHIEF"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -86,7 +94,11 @@
     "COSTA Y PAMPA",
     "LONDON DREAMS"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -107,6 +119,174 @@
     "ESTEBANOPRO",
     "LES TOCA A ELLOS",
     "DIABLO CONOCIDO"
+   ],
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Chile",
+   "time": "19:50",
+   "race": "PORTAVOZ H.",
+   "race_no": "R5C5",
+   "winner": "GONELLI",
+   "places": [
+    "GONELLI",
+    "MACALLAN",
+    "ANDI"
+   ],
+   "order": [
+    "GONELLI",
+    "MACALLAN",
+    "ANDI",
+    "ZALAVERRY",
+    "ISTRIONICO",
+    "NOLAN",
+    "DANGERKAT",
+    "TRIPLECORONADO",
+    "ISIDORA MIA",
+    "STOP PLAYING",
+    "RECHAZADO",
+    "TRANSLUCIDO"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "20:20",
+   "race": "PELAJE H.",
+   "race_no": "R5C6",
+   "winner": "INDIAN SPICE",
+   "places": [
+    "INDIAN SPICE",
+    "REY OLIMPUS",
+    "PLURAL"
+   ],
+   "order": [
+    "INDIAN SPICE",
+    "REY OLIMPUS",
+    "PLURAL",
+    "ALPHATAURI",
+    "ANNCIATORE",
+    "VALERIA FRANCISCA",
+    "OBLAK",
+    "ENCINITAS",
+    "RAMHE",
+    "LA INSTRUMENTISTA",
+    "PERGE",
+    "GRAN VERA",
+    "GRAN NONO",
+    "GOOD PARTNER"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "20:50",
+   "race": "HARAS DE CHILE MARCEL ZAROUR ATANACIO S. ( GRADE II )",
+   "race_no": "R5C7",
+   "winner": "BAHIA PERDIDA",
+   "places": [
+    "BAHIA PERDIDA",
+    "TINY DANCER",
+    "GRAN LLEGADA"
+   ],
+   "order": [
+    "BAHIA PERDIDA",
+    "TINY DANCER",
+    "GRAN LLEGADA",
+    "DIOSA DEL ROCK",
+    "CIAO CIAO BAMBINA",
+    "PIENSA EN SILENCIO",
+    "LA FOULE",
+    "PRIMA DANCER"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "21:20",
+   "race": "POLLITO POLOLO H.",
+   "race_no": "R5C8",
+   "winner": "HYPER ALPHA",
+   "places": [
+    "HYPER ALPHA",
+    "GARFUNKEL",
+    "LUSSO"
+   ],
+   "order": [
+    "HYPER ALPHA",
+    "GARFUNKEL",
+    "LUSSO",
+    "NEW EMPIRE",
+    "REY GABRIEL ANDRES",
+    "RULE OF LAW",
+    "GRAN MIRON",
+    "PRENDE CON AGUA",
+    "RIO SERRANO",
+    "NO ME QUEMES",
+    "MCCLANE",
+    "VENTIDUE"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "21:50",
+   "race": "PONTIUS PILATE H.",
+   "race_no": "R5C9",
+   "winner": "HOUDINI",
+   "places": [
+    "HOUDINI",
+    "FALLEN STAR",
+    "LEYENDA ROJA"
+   ],
+   "order": [
+    "HOUDINI",
+    "FALLEN STAR",
+    "LEYENDA ROJA",
+    "CARTAO PRETO",
+    "DALEMITA",
+    "PATYTA BLACK",
+    "VALCABADO",
+    "GOOD NEPRO",
+    "SEEKING THE SOUL",
+    "PUROS CENTS",
+    "ANGEL EN EL CIELO",
+    "ARCANGEL",
+    "A MI MODO"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "22:20",
+   "race": "PATRON LITO H.",
+   "race_no": "R5C10",
+   "winner": "CIAO XENA",
+   "places": [
+    "CIAO XENA",
+    "MR CARROT",
+    "REGIA PIBA"
+   ],
+   "order": [
+    "CIAO XENA",
+    "MR CARROT",
+    "REGIA PIBA",
+    "NAGAO",
+    "LUCERO ROJO",
+    "STUPENDA",
+    "ROMANINI",
+    "LUCKY BET",
+    "LA MILI",
+    "SCOTISH QUEEN",
+    "SEEKING THE DOLCE",
+    "RUN FAST",
+    "KEIRA",
+    "NARANJITA DULCE",
+    "BLUE FOR EVER"
    ],
    "region": "CL"
   }
