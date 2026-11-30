@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "region": "CL",
- "updated": "2026-11-29T19:57:53Z",
+ "updated": "2026-11-30T01:52:00Z",
  "races": [
   {
    "course": "Santiago",
@@ -30,7 +30,11 @@
     "REY RANGNAR",
     "KORPER"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -54,6 +58,151 @@
     "TIZ GIANT",
     "GRAN REVOLTOSO",
     "LUCKY GUY"
+   ],
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Santiago",
+   "time": "20:03",
+   "race": "VAGABUNDO (1969) H.",
+   "race_no": "R11C3",
+   "winner": "PRIMA NOTTE",
+   "places": [
+    "PRIMA NOTTE",
+    "MI NIETO FRANK",
+    "ALL IN"
+   ],
+   "order": [
+    "PRIMA NOTTE",
+    "MI NIETO FRANK",
+    "ALL IN",
+    "MANAROLA",
+    "DE MUSICA LIGERA",
+    "DOTADITA",
+    "RAPILLANA",
+    "TEA AND MILK",
+    "QUE TERRIBLE",
+    "SOTO DE ANGOL",
+    "TROIS PLUMES",
+    "GIORGIO ELORIGINAL",
+    "LA TOTE",
+    "GOLFISTA"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "20:33",
+   "race": "ANTAR (1952)",
+   "race_no": "R11C4",
+   "winner": "HOPPIS",
+   "places": [
+    "HOPPIS",
+    "LA TINCADITA",
+    "HALEIX"
+   ],
+   "order": [
+    "HOPPIS",
+    "LA TINCADITA",
+    "HALEIX",
+    "TUNDRA",
+    "MI RESERVA",
+    "LA VENETA",
+    "SAINT HONORA",
+    "LA RINCONERA",
+    "NO LA QUIERO",
+    "I WAS ALWAYS",
+    "SENORA DOLLOWAY",
+    "FUE EN VALDIVIA"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "21:03",
+   "race": "PADDOCK STAKES JAIME ALLENDE  U. S. ( GRADE III )",
+   "race_no": "R11C5",
+   "winner": "DASTAN",
+   "places": [
+    "DASTAN",
+    "MISS NINNA",
+    "FOU DE TOI"
+   ],
+   "order": [
+    "DASTAN",
+    "MISS NINNA",
+    "FOU DE TOI",
+    "AMADOU",
+    "BREE",
+    "IMMENSE DEEP",
+    "ROSENDO",
+    "EL FANDI",
+    "SONRIE",
+    "BROWNING",
+    "TIZ KAITO"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "21:33",
+   "race": "GIANTS STEPS (2012) H.",
+   "race_no": "R11C6",
+   "winner": "TU'U MAHEKE",
+   "places": [
+    "TU'U MAHEKE",
+    "MISTERIO LUMINOSO",
+    "RISBY"
+   ],
+   "order": [
+    "TU'U MAHEKE",
+    "MISTERIO LUMINOSO",
+    "RISBY",
+    "DE ORO Y COBRE",
+    "BARELLA",
+    "NOS JUNTO",
+    "LARRYKANE",
+    "LEON DEL VIENTO",
+    "HARRY GO",
+    "NOTA DULCE",
+    "BRUJO DORADO",
+    "LIKE A PRAYER",
+    "AMIT",
+    "BEST PLAYER",
+    "GOOD TEMPTATION"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "22:03",
+   "race": "CURICHE (1962) H.",
+   "race_no": "R11C7",
+   "winner": "SISI STAR",
+   "places": [
+    "SISI STAR",
+    "GRAN KURU",
+    "BLACK AND RED"
+   ],
+   "order": [
+    "SISI STAR",
+    "GRAN KURU",
+    "BLACK AND RED",
+    "EL IMPECABLE",
+    "JAVIVALETU",
+    "CUCCINELLO",
+    "POWER MARINE",
+    "PESO DORADO",
+    "MECEDOR",
+    "AGOSTINA MIA",
+    "ROTHERHAM",
+    "SPECIAL MACHINE",
+    "QUIEN ME PILLO",
+    "RIO DE LAS MINAS"
    ],
    "region": "CL"
   }
