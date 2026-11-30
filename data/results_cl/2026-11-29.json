@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "region": "CL",
- "updated": "2026-11-30T01:52:00Z",
+ "updated": "2026-11-30T11:05:13Z",
  "races": [
   {
    "course": "Santiago",
@@ -92,7 +92,11 @@
     "LA TOTE",
     "GOLFISTA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -119,7 +123,11 @@
     "SENORA DOLLOWAY",
     "FUE EN VALDIVIA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -145,7 +153,11 @@
     "BROWNING",
     "TIZ KAITO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -175,7 +187,11 @@
     "BEST PLAYER",
     "GOOD TEMPTATION"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -204,7 +220,11 @@
     "QUIEN ME PILLO",
     "RIO DE LAS MINAS"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
