@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
  "region": "FR",
- "updated": "2026-12-02T14:38:22Z",
+ "updated": "2026-12-03T16:53:24Z",
  "races": [
   {
    "course": "Deauville",
@@ -31,7 +31,11 @@
     "HERMES WOOD",
     "AL MAX"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -59,7 +63,11 @@
     "BLUE GARRETT",
     "PARMENIDE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -80,6 +88,143 @@
     "TRABUCO",
     "FLINTSHEVA DUGROHO",
     "MY HABITUDE"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Deauville",
+   "time": "14:40",
+   "race": "PRIX LUTHIER",
+   "race_no": "R1C4",
+   "winner": "FORT PAYNE",
+   "places": [
+    "FORT PAYNE",
+    "VERTBOIS",
+    "DREAMLINER"
+   ],
+   "order": [
+    "FORT PAYNE",
+    "VERTBOIS",
+    "DREAMLINER",
+    "LANZELOT GOLD",
+    "HEYBETLI",
+    "TSUKI"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "15:15",
+   "race": "PRIX DE LA CASERNE DELAUNAY",
+   "race_no": "R1C5",
+   "winner": "ANNA MANDARA",
+   "places": [
+    "ANNA MANDARA",
+    "FURY BOXING",
+    "SIETE MISTERIOS"
+   ],
+   "order": [
+    "ANNA MANDARA",
+    "FURY BOXING",
+    "SIETE MISTERIOS",
+    "SOLDIERS CHORUS",
+    "GREAT CHARLIE",
+    "VESCO",
+    "POLMINHAC",
+    "YASHAN FAL",
+    "MISTER BRYAN",
+    "HEY MAN",
+    "JOUKOVKA",
+    "VITESSE",
+    "CLEMENZA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "15:50",
+   "race": "PRIX DE LA HALLE AU BLE",
+   "race_no": "R1C6",
+   "winner": "AZ ZEIVA",
+   "places": [
+    "AZ ZEIVA",
+    "TIMEA",
+    "BRAMANS"
+   ],
+   "order": [
+    "AZ ZEIVA",
+    "TIMEA",
+    "BRAMANS",
+    "NEUSCHWANSTEIN",
+    "SIN CITY",
+    "NOOTKA BAY",
+    "TAKE ME I'M YOURS",
+    "ATANASIO",
+    "WARDAMA",
+    "ANTINEA",
+    "WOFF",
+    "MASSA CHOP",
+    "KIEVSKY"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "16:25",
+   "race": "PRIX DE LA HALLE AU BEURRE",
+   "race_no": "R1C7",
+   "winner": "EFFIRA",
+   "places": [
+    "EFFIRA",
+    "DARI RIVER",
+    "SEPTIMUS"
+   ],
+   "order": [
+    "EFFIRA",
+    "DARI RIVER",
+    "SEPTIMUS",
+    "SATURDAY NIGHT",
+    "WALDKAUZ",
+    "JACK O'BOY",
+    "DALYAMIX",
+    "PRINCESSE BLONDE",
+    "RUBENESQUE",
+    "GRAN HABANO",
+    "EVER FAST",
+    "DORIANELLO",
+    "BEETLEJUICE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "17:03",
+   "race": "PRIX DE LA MAISON DU CIRIER PLANTEFOR",
+   "race_no": "R1C8",
+   "winner": "LAVENDIN",
+   "places": [
+    "LAVENDIN",
+    "SOMMERBLAU",
+    "CORONADO"
+   ],
+   "order": [
+    "LAVENDIN",
+    "SOMMERBLAU",
+    "CORONADO",
+    "STRATOVULCANO",
+    "WALMA",
+    "AURA",
+    "SIMANCAS",
+    "DRIMYS",
+    "AQUILA VOLANTE",
+    "KING OF EYLAU",
+    "BABY HARTWOOD",
+    "ESCAPE GAME",
+    "SWEET DIANA"
    ],
    "region": "FR"
   },
@@ -111,7 +256,11 @@
     "CRYSTAL TONE",
     "ZOUBIBOSS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -135,7 +284,11 @@
     "TORINO DES ISLES",
     "INTESA DEI GRIF"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -160,7 +313,11 @@
     "SAY HAY",
     "MINDANAO"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -183,7 +340,11 @@
     "LE COLOMBAR",
     "ROYAL PALOMA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -205,7 +366,11 @@
     "GOOD GIRL DE FAUST",
     "SOPRAN MISTERY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -231,7 +396,11 @@
     "ANTINORI",
     "BULLES DES ANGES"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -256,6 +425,202 @@
     "FANDERIK",
     "JEANNE DE GUYE",
     "COW BOY"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "14:57",
+   "race": "PRIX DU BERRY",
+   "race_no": "R4C1",
+   "winner": "KLYDE GALAA",
+   "places": [
+    "KLYDE GALAA",
+    "KEOPS DU BUHOT",
+    "KARO FASHION"
+   ],
+   "order": [
+    "KLYDE GALAA",
+    "KEOPS DU BUHOT",
+    "KARO FASHION",
+    "KING STEED",
+    "KALICINE",
+    "KING EVOLUTION",
+    "KOH PHI PHI ISLAND",
+    "KILLY D'IRATY",
+    "KAZEG TALVA",
+    "KADEAU DE L'AVRE",
+    "KING IMPERIAL",
+    "KADOLE JULOUROZO"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "15:32",
+   "race": "PRIX DE QUINCY SOUS SENART",
+   "race_no": "R4C2",
+   "winner": "NORDET ONE",
+   "places": [
+    "NORDET ONE",
+    "NARTEN DANOVER",
+    "NADAL D'OLIVERIE"
+   ],
+   "order": [
+    "NORDET ONE",
+    "NARTEN DANOVER",
+    "NADAL D'OLIVERIE",
+    "NIKY DU LOGIS",
+    "NATIF DU MANOLET",
+    "NOBODY KNOWS",
+    "NIRVANA DE VANDEL",
+    "NEW FRIEND",
+    "NASH",
+    "NARUTO UZUMAKI"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:07",
+   "race": "PRIX DE QUIMPER",
+   "race_no": "R4C3",
+   "winner": "MIRTHE DE REUX",
+   "places": [
+    "MIRTHE DE REUX",
+    "MA JOLIE BECO",
+    "MERVEILLE DAB"
+   ],
+   "order": [
+    "MIRTHE DE REUX",
+    "MA JOLIE BECO",
+    "MERVEILLE DAB",
+    "MAMZELLE DREAM",
+    "MAUNY DE PLAY",
+    "MALOLA DES RIOULTS",
+    "MILA CAAL",
+    "MADE IN ATALANTE",
+    "MANZANA",
+    "MUSUBI DE BELLANDE",
+    "MIA DU BLEQUIN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:42",
+   "race": "PRIX CIRCINUS",
+   "race_no": "R4C4",
+   "winner": "NIRJHARA",
+   "places": [
+    "NIRJHARA",
+    "NICE DREAM MESLOIS",
+    "NOBLE DIABLE MEF"
+   ],
+   "order": [
+    "NIRJHARA",
+    "NICE DREAM MESLOIS",
+    "NOBLE DIABLE MEF",
+    "NIKY D'AMOUR",
+    "NEOH DAIRPET",
+    "NAME IS DAIRPET",
+    "NOOK DE CONROS"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "17:20",
+   "race": "PRIX DE MONTAIGU",
+   "race_no": "R4C5",
+   "winner": "LOUISIANE LEMAN",
+   "places": [
+    "LOUISIANE LEMAN",
+    "LUCRECE HAUFOR",
+    "LIBERTY JIEL"
+   ],
+   "order": [
+    "LOUISIANE LEMAN",
+    "LUCRECE HAUFOR",
+    "LIBERTY JIEL",
+    "LIBRA SUPREME",
+    "LADY DE MELLERAY",
+    "LAHANNA DESBOIS",
+    "L'ABEILLE DU DOME",
+    "LEGENDE CHENEVIERE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "17:55",
+   "race": "PRIX DE LANGON",
+   "race_no": "R4C6",
+   "winner": "MONTANA DU BOIS",
+   "places": [
+    "MONTANA DU BOIS",
+    "MILLESIME GRIFF",
+    "MELO DU LOCHEUR"
+   ],
+   "order": [
+    "MONTANA DU BOIS",
+    "MILLESIME GRIFF",
+    "MELO DU LOCHEUR",
+    "MACKMAHCATH",
+    "MALAKY FAFA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "18:27",
+   "race": "PRIX D'AMBERAC",
+   "race_no": "R4C7",
+   "winner": "OASIS DREAM",
+   "places": [
+    "OASIS DREAM",
+    "OLYMPE KAYZ",
+    "OKLAHOMA CITY"
+   ],
+   "order": [
+    "OASIS DREAM",
+    "OLYMPE KAYZ",
+    "OKLAHOMA CITY",
+    "ORCHIDEE D'AVRIL",
+    "OVERDOSE BOND",
+    "ORAGE VINCI",
+    "ODIN MARBEN",
+    "OBOY BILOU",
+    "OLIU MAG",
+    "ONE NIGHT LOVE",
+    "OUZO DU POMMEREUX"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "18:59",
+   "race": "PRIX DE GOUAREC",
+   "race_no": "R4C8",
+   "winner": "NOSTALGIE DE BLAY",
+   "places": [
+    "NOSTALGIE DE BLAY",
+    "NEIVA DU ROY",
+    "NINA"
+   ],
+   "order": [
+    "NOSTALGIE DE BLAY",
+    "NEIVA DU ROY",
+    "NINA",
+    "NOISETTE MIKA",
+    "NELYRIA NEMO",
+    "NOUBA DU SAPHIR",
+    "NAYA D'AGICE",
+    "NOUBA CASTELETS"
    ],
    "region": "FR"
   }
