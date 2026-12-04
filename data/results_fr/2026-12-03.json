@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "region": "FR",
- "updated": "2026-12-03T16:53:29Z",
+ "updated": "2026-12-04T09:06:55Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -28,7 +28,11 @@
     "HERCULE DE LEAU",
     "INFINIMENT CITRON"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -50,7 +54,11 @@
     "METAVERS ERA",
     "MANON BLONDE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -72,7 +80,11 @@
     "NUITEE D'AMOUR",
     "NAOMIE DU VIVIER"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -93,7 +105,11 @@
     "ODYSSEE DU FER",
     "OSMOSE TURGOT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -119,7 +135,11 @@
     "NAPOLEON AS",
     "NORTHWOOD"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -146,7 +166,11 @@
     "MY LUCK",
     "MOUSTACHE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -178,6 +202,29 @@
     "ONANA BOKO",
     "LAPIS LAZULI"
    ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "17:06",
+   "race": "PRIX PAUL BUQUET",
+   "race_no": "R1C8",
+   "winner": "IMPALA DE VAL",
+   "places": [
+    "IMPALA DE VAL",
+    "IDEALE DU CHENE",
+    "KELLY DE BANVILLE"
+   ],
+   "order": [
+    "IMPALA DE VAL",
+    "IDEALE DU CHENE",
+    "KELLY DE BANVILLE",
+    "KAPAULA DE L'EPINE"
+   ],
    "region": "FR"
   },
   {
@@ -202,7 +249,11 @@
     "MARVELOUS SYMPHONY",
     "SATURNE DU LUY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -228,7 +279,11 @@
     "NESTOR DU GRILLON",
     "TAO DE MAINE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -252,7 +307,11 @@
     "WOOCHAPATONE",
     "MASTER DU LARGE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -272,7 +331,11 @@
     "PAU CLERMONT",
     "BEAUTYSTARS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -296,7 +359,11 @@
     "LABELLEVIE",
     "EXUPERY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -320,7 +387,11 @@
     "SPLENDIOSE",
     "MALICE DES BLINS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -341,7 +412,11 @@
     "NAR KANJI",
     "NARCISSE MOME"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -364,7 +439,11 @@
     "MUSIC DES BRUYERES",
     "CHASING GREAT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -386,7 +465,11 @@
     "CHANSON DOUCE",
     "VENETIAN TEMPLE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -412,7 +495,11 @@
     "COCO VANILLE",
     "PACTIMACE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -439,7 +526,11 @@
     "RASCAL RECKNELL",
     "BANOU"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -465,7 +556,11 @@
     "OCTOBRE ROSE",
     "SATAR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -492,7 +587,11 @@
     "STYLO",
     "FAN DE CHOP"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -520,7 +619,11 @@
     "ROSE DIAMANT",
     "KUNGSLAND"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -549,7 +652,11 @@
     "GO FOR IT",
     "BETISE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -574,7 +681,11 @@
     "EXCAVATE",
     "FRENCH EXPRESS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -600,7 +711,11 @@
     "I LOVE IGNY",
     "HAPPY LYL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -621,6 +736,151 @@
     "LAVINIA DES ILES",
     "LOTTA SUEDOISE",
     "LOIC BARON"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "16:50",
+   "race": "PRIX DE LA ROQUE D'ANTHERON",
+   "race_no": "R4C3",
+   "winner": "L'AMBASSADEUR",
+   "places": [
+    "L'AMBASSADEUR",
+    "LEONITO STAR",
+    "LOULOU CEMAX"
+   ],
+   "order": [
+    "L'AMBASSADEUR",
+    "LEONITO STAR",
+    "LOULOU CEMAX",
+    "MORDU DE FOOT",
+    "MADE IN CARLESS",
+    "LEE ROCK BOND",
+    "LITTLE KING ELEVEN",
+    "MISS LOUBRESSE",
+    "LOVELY GIRL ELGE",
+    "MEGANE DE CERISY",
+    "LUTIN QUICK"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "17:22",
+   "race": "GRAND PRIX DE LA FEDERATION",
+   "race_no": "R4C4",
+   "winner": "KINGSLAND DE SIMM",
+   "places": [
+    "KINGSLAND DE SIMM",
+    "KALIE TEJY",
+    "INVISIBLE SAM"
+   ],
+   "order": [
+    "KINGSLAND DE SIMM",
+    "KALIE TEJY",
+    "INVISIBLE SAM",
+    "KOTKIE",
+    "JUP AND STAR",
+    "HATOUT DE CONNEE",
+    "INDIGO PIERJI",
+    "JONQUILLETE CREPIN",
+    "HONEY DE TOUCHYVON"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "17:49",
+   "race": "PRIX DES LUCIOLES",
+   "race_no": "R4C5",
+   "winner": "NEW DESTIN",
+   "places": [
+    "NEW DESTIN",
+    "NASHVILLE DREAM",
+    "NELSON D'ECOTAY"
+   ],
+   "order": [
+    "NEW DESTIN",
+    "NASHVILLE DREAM",
+    "NELSON D'ECOTAY",
+    "NOUMEA DE NIMES",
+    "NORA D'HOULBEC"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "18:17",
+   "race": "PRIX DE NOVES",
+   "race_no": "R4C6",
+   "winner": "JEFF BOLERO",
+   "places": [
+    "JEFF BOLERO",
+    "JABELLINA",
+    "JAZZ DE MONGOCHY"
+   ],
+   "order": [
+    "JEFF BOLERO",
+    "JABELLINA",
+    "JAZZ DE MONGOCHY",
+    "JUSSIE",
+    "JOYAU DU VIVIER",
+    "JOSE DU CHERISAY",
+    "JAGUAR D'HERMES",
+    "JOJO DE BOURGOGNE",
+    "JAVA DE NERET"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "18:45",
+   "race": "PRIX FLORESTAN",
+   "race_no": "R4C7",
+   "winner": "KING MAKER",
+   "places": [
+    "KING MAKER",
+    "LAURIER D'AIROU",
+    "MENTEUSE PAN"
+   ],
+   "order": [
+    "KING MAKER",
+    "LAURIER D'AIROU",
+    "MENTEUSE PAN",
+    "LA HORSE",
+    "L'AIGLE",
+    "KHEOPS DU PERRON",
+    "LISE DE LA MARFEE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "19:15",
+   "race": "PRIX DE REVOUIROLLE",
+   "race_no": "R4C8",
+   "winner": "KRUNCH BOCNEUF",
+   "places": [
+    "KRUNCH BOCNEUF",
+    "IMPRESARIO",
+    "JUAN PERRINE"
+   ],
+   "order": [
+    "KRUNCH BOCNEUF",
+    "IMPRESARIO",
+    "JUAN PERRINE",
+    "JACQUOT DU DOME",
+    "JERELDA",
+    "JAPON DAIRPET",
+    "KOOL GEORGES",
+    "GRAND RESTAURANT",
+    "JUNIOR DU VIVIER",
+    "HEY YOU"
    ],
    "region": "FR"
   }
