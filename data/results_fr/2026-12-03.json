@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "region": "FR",
- "updated": "2026-12-04T09:06:55Z",
+ "updated": "2026-12-04T20:20:17Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -225,7 +225,11 @@
     "KELLY DE BANVILLE",
     "KAPAULA DE L'EPINE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Angers Eventard",
@@ -767,7 +771,11 @@
     "MEGANE DE CERISY",
     "LUTIN QUICK"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -791,7 +799,11 @@
     "JONQUILLETE CREPIN",
     "HONEY DE TOUCHYVON"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -811,7 +823,11 @@
     "NOUMEA DE NIMES",
     "NORA D'HOULBEC"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -835,7 +851,11 @@
     "JOJO DE BOURGOGNE",
     "JAVA DE NERET"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -857,7 +877,11 @@
     "KHEOPS DU PERRON",
     "LISE DE LA MARFEE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -882,7 +906,11 @@
     "JUNIOR DU VIVIER",
     "HEY YOU"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
