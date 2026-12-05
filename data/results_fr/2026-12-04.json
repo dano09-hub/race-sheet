@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "region": "FR",
- "updated": "2026-12-04T20:20:23Z",
+ "updated": "2026-12-05T02:32:40Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -26,7 +26,11 @@
     "MAMBO DE JAUDRAIS",
     "MICHIGAN BLUE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -54,7 +58,11 @@
     "KATELINE DE BRY",
     "KATE DU RIL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -82,7 +90,11 @@
     "LEOPOLD DU BANNEY",
     "LATINO LA MAZURE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -109,7 +121,11 @@
     "JUNIOR STEED",
     "JEUDI DES RACQUES"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -133,6 +149,87 @@
     "NATIVE DU TRIO",
     "NINETEEN SOMOLLI",
     "NINKASI SOYER"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "20:21",
+   "race": "PRIX ATROPOS",
+   "race_no": "R1C6",
+   "winner": "MISS DE BAILLE",
+   "places": [
+    "MISS DE BAILLE",
+    "MELODY LUDOISE",
+    "MARIANNE"
+   ],
+   "order": [
+    "MISS DE BAILLE",
+    "MELODY LUDOISE",
+    "MARIANNE",
+    "MALLAURY D'AVEL",
+    "MAYA DES GENETS",
+    "MEDINA DREAM",
+    "MARGATE",
+    "MAJUSCULE",
+    "MELITTE DE RIVIERE",
+    "MATA HARI"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "20:53",
+   "race": "PRIX DES RENCONTRES INTERNATIONALES",
+   "race_no": "R1C7",
+   "winner": "KARMA QUICK",
+   "places": [
+    "KARMA QUICK",
+    "IQUITO PLANCHETTE",
+    "IGNACE GUENESERIE"
+   ],
+   "order": [
+    "KARMA QUICK",
+    "IQUITO PLANCHETTE",
+    "IGNACE GUENESERIE",
+    "INCREDIBLE GO",
+    "IZIASLAV TEK",
+    "HEROIC DES BOSC",
+    "HARLEY DELTO",
+    "HANUGAN",
+    "HALTESS GRIFF",
+    "IPSO D'AVIGNERE",
+    "JISMIE GRIFF",
+    "JAVA DE BOITRON",
+    "ICI PARIS EFJI",
+    "KHARNAS"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "21:18",
+   "race": "PRIX HEDDA",
+   "race_no": "R1C8",
+   "winner": "JADORE JULRY",
+   "places": [
+    "JADORE JULRY",
+    "JUMPER MATIDY",
+    "JEDEO DES VAUX"
+   ],
+   "order": [
+    "JADORE JULRY",
+    "JUMPER MATIDY",
+    "JEDEO DES VAUX",
+    "JOB KERVILOU",
+    "JENNY LEGEND",
+    "JIPEBE",
+    "JUST ME NESLE",
+    "JOUR DE VICTOIRE"
    ],
    "region": "FR"
   },
@@ -161,7 +258,11 @@
     "IMTITI",
     "JACINTHE FOUTEAU"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
@@ -187,7 +288,11 @@
     "LUCKY CHUCKY",
     "LOOK AT ME LULU"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
@@ -212,7 +317,11 @@
     "NARCOTIC",
     "NINO DE LUNA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
@@ -236,7 +345,11 @@
     "MONA DE MONTI",
     "MARMARA BLEUE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
@@ -261,7 +374,11 @@
     "MAUI",
     "MENTOR DU BOUILLON"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
@@ -290,7 +407,11 @@
     "LIZY DE LA SALETTE",
     "LOKA LOKA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
@@ -309,7 +430,11 @@
     "KARO DAIRPET",
     "KIM DE BEAUM"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
@@ -339,7 +464,11 @@
     "JAG ROYAL",
     "JOYCE DE COSSE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -361,7 +490,11 @@
     "TETUAN",
     "MONAMI CROYSSANCE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -384,7 +517,11 @@
     "PRINCE D'AZUR",
     "RASTAGORA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -408,7 +545,11 @@
     "LUCKY LOCO",
     "PLACE DU TROCADERO"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -432,7 +573,11 @@
     "ZARACOVA",
     "KUKINHA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -461,7 +606,11 @@
     "LA PORTUGAISE",
     "AL RASSOUL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -488,7 +637,11 @@
     "LEHA",
     "THE BLACK STONE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -516,7 +669,11 @@
     "BOGADO",
     "REINE DE BAVIERE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -546,7 +703,11 @@
     "HAUTE GAMME",
     "PIC DU MIDI"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -572,7 +733,11 @@
     "KALINE DE VIRE",
     "KIRA DE CHARENCEY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -602,7 +767,11 @@
     "KING OF CASH",
     "KINDER DE LA NAVE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -630,7 +799,11 @@
     "INSTANT D'HAUFOR",
     "JAGUAR WIT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -661,7 +834,11 @@
     "LOOKING GOOD ER",
     "LUCKY ROSE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -688,7 +865,11 @@
     "MYSTERIOUS LOVE",
     "MAESTRO BILOU"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -710,7 +891,11 @@
     "KISS COOL MIJACK",
     "JAMAIQUE DE HOERDT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -733,7 +918,11 @@
     "NADIA DES ARRIS",
     "NINA DES MONTS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Mauquenchy",
@@ -761,7 +950,11 @@
     "KARLO",
     "KAIROS DU VAL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
