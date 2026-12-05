@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "region": "FR",
- "updated": "2026-12-05T02:32:40Z",
+ "updated": "2026-12-05T11:09:42Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -179,7 +179,11 @@
     "MELITTE DE RIVIERE",
     "MATA HARI"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -208,7 +212,11 @@
     "ICI PARIS EFJI",
     "KHARNAS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -231,7 +239,11 @@
     "JUST ME NESLE",
     "JOUR DE VICTOIRE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Saint Brieuc",
