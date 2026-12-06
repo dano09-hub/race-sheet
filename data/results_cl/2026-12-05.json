@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "region": "CL",
- "updated": "2026-12-06T01:29:31Z",
+ "updated": "2026-12-06T09:27:34Z",
  "races": [
   {
    "course": "Chile",
@@ -144,7 +144,11 @@
     "MIDNIGHT BLOOM",
     "GROSSETO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -173,7 +177,11 @@
     "NAGAO",
     "KEIRA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -198,7 +206,11 @@
     "BLANQUITA SPIRIT",
     "ANDINA LAW"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -223,7 +235,11 @@
     "TRANSLUCIDO",
     "EL MASACRE"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -253,7 +269,11 @@
     "PITER ALFONSO",
     "EL FELICIDAD"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -282,7 +302,11 @@
     "SEEKING THE SOUL",
     "MUY MATON"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -311,7 +335,11 @@
     "YO LO ENTIENDO",
     "CALLAHAN"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
