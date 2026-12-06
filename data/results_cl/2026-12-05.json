@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "region": "CL",
- "updated": "2026-12-05T19:53:31Z",
+ "updated": "2026-12-06T01:29:31Z",
  "races": [
   {
    "course": "Chile",
@@ -28,7 +28,11 @@
     "PISTOLA VELAZQUEZ",
     "GIORGIO ELORIGINAL"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -52,7 +56,11 @@
     "ROCE SECRETO",
     "LA INSTRUMENTISTA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -78,7 +86,11 @@
     "HOMENAJE AL VINO",
     "AFICIONADO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -101,6 +113,203 @@
     "NUNCA PERDONA",
     "ARTURO ROBERTO",
     "GREEK GOD"
+   ],
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Chile",
+   "time": "19:50",
+   "race": "RIO MAIPO H.",
+   "race_no": "R5C5",
+   "winner": "NIHUIL",
+   "places": [
+    "NIHUIL",
+    "PLURAL",
+    "ENCINITAS"
+   ],
+   "order": [
+    "NIHUIL",
+    "PLURAL",
+    "ENCINITAS",
+    "ANNCIATORE",
+    "ALPHATAURI",
+    "TODO LO ILUMINAS",
+    "CACHORRITA MIA",
+    "EL FLORITO",
+    "CARITA DE CULPABLE",
+    "MIDNIGHT BLOOM",
+    "GROSSETO"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "20:20",
+   "race": "REMUS H.",
+   "race_no": "R5C6",
+   "winner": "NAIPUR RAIDER",
+   "places": [
+    "NAIPUR RAIDER",
+    "SOUND DUBAI",
+    "PREZIOSI"
+   ],
+   "order": [
+    "NAIPUR RAIDER",
+    "SOUND DUBAI",
+    "PREZIOSI",
+    "LA MILI",
+    "PATYTA BLACK",
+    "HERMANO ERIC",
+    "LUCIA DE SIRACUSA",
+    "SIGUE IGUAL",
+    "VICENTICA MARIA",
+    "MAXIWARIO",
+    "STUPENDA",
+    "DRINK'S VALLEY",
+    "NAGAO",
+    "KEIRA"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "20:50",
+   "race": "SAMUEL SANCHEZ VIAL S.",
+   "race_no": "R5C7",
+   "winner": "ALTA GAMA",
+   "places": [
+    "ALTA GAMA",
+    "TIZ RATE",
+    "QUEEN MAHARANI"
+   ],
+   "order": [
+    "ALTA GAMA",
+    "TIZ RATE",
+    "QUEEN MAHARANI",
+    "OCTAVA REGION",
+    "ESTAQUILLA",
+    "MIA VITTORIA",
+    "NEZUKO",
+    "OTARU",
+    "BLANQUITA SPIRIT",
+    "ANDINA LAW"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "21:20",
+   "race": "ROBBIE H.",
+   "race_no": "R5C8",
+   "winner": "RESURGIREMOS",
+   "places": [
+    "RESURGIREMOS",
+    "CARAMEL FRAPPE",
+    "STOP PLAYING"
+   ],
+   "order": [
+    "RESURGIREMOS",
+    "CARAMEL FRAPPE",
+    "STOP PLAYING",
+    "RECHAZADO",
+    "TITIMATEX",
+    "TRIPLECORONADO",
+    "MONACO",
+    "ISTRIONICO",
+    "TRANSLUCIDO",
+    "EL MASACRE"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "21:50",
+   "race": "ROSSANO H.",
+   "race_no": "R5C9",
+   "winner": "NEGRO MALDONAO",
+   "places": [
+    "NEGRO MALDONAO",
+    "GLADIADOR ART",
+    "CONOCIENDOTE"
+   ],
+   "order": [
+    "NEGRO MALDONAO",
+    "GLADIADOR ART",
+    "CONOCIENDOTE",
+    "TEEN WOLF",
+    "GOLD ESCUDERO",
+    "SALTO DE LUZ",
+    "EL ORADOR",
+    "BERNOULLI",
+    "AUDELIO",
+    "NUEVO HORIZONTE",
+    "PONLE TOBY",
+    "ALINFINITOYMASALLA",
+    "NO ME PILLA",
+    "PITER ALFONSO",
+    "EL FELICIDAD"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "22:20",
+   "race": "REALKO H.",
+   "race_no": "R5C10",
+   "winner": "LADY MANU",
+   "places": [
+    "LADY MANU",
+    "REGIA PIBA",
+    "AIRE DE TIGRE"
+   ],
+   "order": [
+    "LADY MANU",
+    "REGIA PIBA",
+    "AIRE DE TIGRE",
+    "EL PUNTUO",
+    "FLORO CHICO",
+    "SILENE",
+    "EASY PEASY",
+    "YERI STAR",
+    "SHIIKA",
+    "LIKE A PRAYER",
+    "AMBROSE",
+    "MAESTRO SANCHEZ",
+    "SEEKING THE SOUL",
+    "MUY MATON"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "22:50",
+   "race": "REMILGO H.",
+   "race_no": "R5C11",
+   "winner": "INDIAN TIGER",
+   "places": [
+    "INDIAN TIGER",
+    "COMO UN CORAZON",
+    "MERKEL"
+   ],
+   "order": [
+    "INDIAN TIGER",
+    "COMO UN CORAZON",
+    "MERKEL",
+    "PENSANDO EN VOS",
+    "DALEMITA",
+    "LA HERMANA",
+    "DIOSA KALI",
+    "NOTABLE DON",
+    "ANGEL EN EL CIELO",
+    "CALIFORNIA DADDY",
+    "PUROS CENTS",
+    "ARCANGEL",
+    "YO LO ENTIENDO",
+    "CALLAHAN"
    ],
    "region": "CL"
   }
