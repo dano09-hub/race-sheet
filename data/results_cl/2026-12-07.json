@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "region": "CL",
- "updated": "2026-12-08T01:18:01Z",
+ "updated": "2026-12-08T11:56:16Z",
  "races": [
   {
    "course": "Valparaiso",
@@ -25,7 +25,11 @@
     "JARUM",
     "DEMIR"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -48,7 +52,11 @@
     "EL REY LEON",
     "PELUKA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -71,7 +79,11 @@
     "EL PARTNER",
     "MONSIEUR POIROT"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -94,7 +106,11 @@
     "ROCK DE ORO",
     "SOCIO BUENO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }

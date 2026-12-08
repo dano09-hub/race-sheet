@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-08",
+ "region": "FR",
+ "updated": "2026-12-08T11:56:14Z",
+ "races": [
+  {
+   "course": "Fontainebleau",
+   "time": "09:54",
+   "race": "PRIX DU FER A CHEVAL",
+   "race_no": "R2C1",
+   "winner": "SUCCESS STEPS",
+   "places": [
+    "SUCCESS STEPS",
+    "FLEUVE ROUGE",
+    "PASTOR AND COLLUX"
+   ],
+   "order": [
+    "SUCCESS STEPS",
+    "FLEUVE ROUGE",
+    "PASTOR AND COLLUX",
+    "MARANNE",
+    "MIRALIS",
+    "MALICE DE VEGUY",
+    "ADOLLARANDADREAM",
+    "NEVER MIND SIVOLA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Fontainebleau",
+   "time": "10:24",
+   "race": "PRIX DE LA VILLE D'AVON",
+   "race_no": "R2C2",
+   "winner": "BUONSOLE",
+   "places": [
+    "BUONSOLE",
+    "LUNA NOSTRA",
+    "KENCHAK"
+   ],
+   "order": [
+    "BUONSOLE",
+    "LUNA NOSTRA",
+    "KENCHAK",
+    "IRUPTA MATUTA",
+    "L'AUMONIERE",
+    "RYGIA",
+    "MIKARITON"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Fontainebleau",
+   "time": "11:01",
+   "race": "PRIX DES GENETS",
+   "race_no": "R2C3",
+   "winner": "YIDDISH",
+   "places": [
+    "YIDDISH",
+    "MAILUNE",
+    "TIME IS MONEY"
+   ],
+   "order": [
+    "YIDDISH",
+    "MAILUNE",
+    "TIME IS MONEY",
+    "NO PAIN NO GAIN",
+    "SIGURD MAN",
+    "NASDAQ DU SEUIL",
+    "PAR ICI LA MONNAIE",
+    "LOVE ME TRUE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Fontainebleau",
+   "time": "11:35",
+   "race": "PRIX DES GRANDS FEUILLARDS",
+   "race_no": "R2C4",
+   "winner": "MR RAFFLES",
+   "places": [
+    "MR RAFFLES",
+    "N'ATTENDONS PAS",
+    "MASTER FALCON"
+   ],
+   "order": [
+    "MR RAFFLES",
+    "N'ATTENDONS PAS",
+    "MASTER FALCON",
+    "CIEL MON CASTOR",
+    "SANGRE DE DRAGO",
+    "FAKIR DE MIX",
+    "CHASING GREAT",
+    "BELLE VENDANGE",
+    "MAMAZARA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Chantilly",
+   "time": "10:42",
+   "race": "PRIX DE HAMEAU LA CHAUSSEE",
+   "race_no": "R3C1",
+   "winner": "SAYVILLE",
+   "places": [
+    "SAYVILLE",
+    "BALAKIREV",
+    "PAS DANSANT"
+   ],
+   "order": [
+    "SAYVILLE",
+    "BALAKIREV",
+    "PAS DANSANT",
+    "WADI",
+    "PEN AND SWORD",
+    "BOURGOIN",
+    "TAXI ROSE",
+    "CHARMING ZEL",
+    "IKOTOFETSY"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Chantilly",
+   "time": "11:18",
+   "race": "PRIX DE LA VALLEE DE L'AUTOMNE",
+   "race_no": "R3C2",
+   "winner": "JEMAA EL FNA",
+   "places": [
+    "JEMAA EL FNA",
+    "DIVO TWO TIMES",
+    "COLOSAAL"
+   ],
+   "order": [
+    "JEMAA EL FNA",
+    "DIVO TWO TIMES",
+    "COLOSAAL",
+    "VOLLT",
+    "RUN LIWAY",
+    "GHIRLANDA",
+    "LAUGH IS ENOUGH",
+    "DREAMS CHOPE",
+    "OROPENDOLA"
+   ],
+   "region": "FR"
+  }
+ ]
+}
