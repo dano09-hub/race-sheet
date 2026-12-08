@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-07",
+ "region": "CL",
+ "updated": "2026-12-08T01:18:01Z",
+ "races": [
+  {
+   "course": "Valparaiso",
+   "time": "19:45",
+   "race": "PALMITO H.",
+   "race_no": "R7C2",
+   "winner": "MAX ALL IN",
+   "places": [
+    "MAX ALL IN",
+    "CALVETI",
+    "ROPOPOMPOM"
+   ],
+   "order": [
+    "MAX ALL IN",
+    "CALVETI",
+    "ROPOPOMPOM",
+    "KING OCTOPUS",
+    "RESISTENTE",
+    "ENCANTO VELOZ",
+    "HOOTEROAD",
+    "JARUM",
+    "DEMIR"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Valparaiso",
+   "time": "20:20",
+   "race": "PLATA PURA H.",
+   "race_no": "R7C3",
+   "winner": "CALIFORNIA SPRING",
+   "places": [
+    "CALIFORNIA SPRING",
+    "GIPSY VANNER",
+    "BIG WALLACE"
+   ],
+   "order": [
+    "CALIFORNIA SPRING",
+    "GIPSY VANNER",
+    "BIG WALLACE",
+    "ARENA DE VERONA",
+    "LUCKY BOSS",
+    "MI CHUNCHITA",
+    "EL REY LEON",
+    "PELUKA"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Valparaiso",
+   "time": "20:50",
+   "race": "PARIENTE",
+   "race_no": "R7C4",
+   "winner": "PIRATA BIGOTON",
+   "places": [
+    "PIRATA BIGOTON",
+    "MI AMIGO ANDRESITO",
+    "CORAZON COBARDE"
+   ],
+   "order": [
+    "PIRATA BIGOTON",
+    "MI AMIGO ANDRESITO",
+    "CORAZON COBARDE",
+    "WINKAT",
+    "BOTAO A MACANUO",
+    "PITUQUITO",
+    "EL PARTNER",
+    "MONSIEUR POIROT"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Valparaiso",
+   "time": "21:20",
+   "race": "PADDOCK BAR",
+   "race_no": "R7C5",
+   "winner": "CHARMING TIZ",
+   "places": [
+    "CHARMING TIZ",
+    "SINNERBARATO",
+    "MI PARIENTE"
+   ],
+   "order": [
+    "CHARMING TIZ",
+    "SINNERBARATO",
+    "MI PARIENTE",
+    "GUAPO LIMENO",
+    "VITTORINO",
+    "INVASOR SURENO",
+    "ROCK DE ORO",
+    "SOCIO BUENO"
+   ],
+   "region": "CL"
+  }
+ ]
+}
