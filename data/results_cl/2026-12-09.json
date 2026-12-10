@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "region": "CL",
- "updated": "2026-12-10T02:26:20Z",
+ "updated": "2026-12-10T17:18:45Z",
  "races": [
   {
    "course": "Valparaiso",
@@ -28,7 +28,11 @@
     "MARINO SIN VACILAR",
     "ROJO BURGUES"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -53,7 +57,11 @@
     "HOVLAND",
     "MICKY"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -78,7 +86,11 @@
     "EL NINJA",
     "ARAUKAN"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -104,7 +116,11 @@
     "GLI AMICI",
     "OMAYGOD"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
