@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "region": "CL",
- "updated": "2026-12-16T07:17:26Z",
+ "updated": "2026-12-16T20:48:11Z",
  "races": [
   {
    "course": "Concepcion",
@@ -24,7 +24,11 @@
     "MACKLIN",
     "MAGO DE NAIPES"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -49,7 +53,11 @@
     "IL IMPERATORE",
     "EL MEJOR DE MARIO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -73,7 +81,11 @@
     "LIBRE PENSADOR",
     "REY MANUEL"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -96,7 +108,11 @@
     "SAKMO",
     "QUIERO TODO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -114,7 +130,11 @@
     "CORNELIO ESCIPION",
     "DOBLE NEGRO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -140,7 +160,11 @@
     "SIN EL",
     "CHARLY CHARLY"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
