@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "region": "FR",
- "updated": "2026-12-15T14:54:56Z",
+ "updated": "2026-12-16T07:17:24Z",
  "races": [
   {
    "course": "Pau",
@@ -26,7 +26,11 @@
     "NUMEROBIS",
     "CELESTE DE MAINE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -47,7 +51,11 @@
     "LISETTE D'ESTRUVAL",
     "JALOGNY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -74,7 +82,11 @@
     "ELIAN",
     "KIDNAPPEUR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -97,7 +109,11 @@
     "MARVEL D'AUBRELLE",
     "TSAR DE MAINE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -124,6 +140,91 @@
     "KENWUKAIR",
     "DUDAS",
     "MYRINA DE BORN"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Pau",
+   "time": "14:40",
+   "race": "PRIX EMILE LALANNE",
+   "race_no": "R1C6",
+   "winner": "NOMADE",
+   "places": [
+    "NOMADE",
+    "HOKUSAI VALLIS",
+    "NUPSALA NOLIMIT"
+   ],
+   "order": [
+    "NOMADE",
+    "HOKUSAI VALLIS",
+    "NUPSALA NOLIMIT",
+    "RAFFLES LIAISON",
+    "BUBBLE STOCK",
+    "TAFEDNEY",
+    "FORTUNA",
+    "PREZIENNE DU LARGE",
+    "PAS DE QUARTIER",
+    "LULLY DES BRUYERES"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "15:24",
+   "race": "PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
+   "race_no": "R1C7",
+   "winner": "ESPRONCEDA",
+   "places": [
+    "ESPRONCEDA",
+    "NEW RUN",
+    "MOONZIKNUIT"
+   ],
+   "order": [
+    "ESPRONCEDA",
+    "NEW RUN",
+    "MOONZIKNUIT",
+    "NALON RIVER",
+    "LIGHTNING GIRL",
+    "LE LEGIONNAIRE",
+    "FINEPAL FAL",
+    "MERLE",
+    "SPIRIT GIRL",
+    "MICOCOULIER",
+    "BLEU NUIT",
+    "ENBAKIRUN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "16:00",
+   "race": "PRIX ABEL RAMON DIAGO",
+   "race_no": "R1C8",
+   "winner": "PABLO",
+   "places": [
+    "PABLO",
+    "ALERIC",
+    "DROP"
+   ],
+   "order": [
+    "PABLO",
+    "ALERIC",
+    "DROP",
+    "KESIUS DU GRANIT",
+    "BARON ZANZI",
+    "TUTTI BELLA",
+    "KIMFLY",
+    "AULKO",
+    "NARUTO",
+    "OAK CREEK",
+    "TENUTA",
+    "JUST FOR WIN",
+    "MONTE CRISTO",
+    "KEBEBASAN"
    ],
    "region": "FR"
   },
@@ -155,7 +256,11 @@
     "MOISSON DE LA COTE",
     "MUTINE DE FRECA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Bordeaux le Bouscat",
@@ -186,7 +291,11 @@
     "LINE GASCOGNE",
     "LEONIDAS DE GUELLE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Bordeaux le Bouscat",
@@ -212,7 +321,11 @@
     "LAZZARO DREAM",
     "LEON JERSOP"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Bordeaux le Bouscat",
@@ -241,7 +354,11 @@
     "JOKER GES",
     "JUSTIN DE MARCAY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Bordeaux le Bouscat",
@@ -266,7 +383,11 @@
     "JUDY MATIDY",
     "HODE DE LA VRONDE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Bordeaux le Bouscat",
@@ -293,7 +414,11 @@
     "NEBRASKO",
     "NAHAR MARCEAUX"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Bordeaux le Bouscat",
@@ -318,7 +443,11 @@
     "KATAVIA PRESS",
     "KENZO DE LA CRIERE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -342,7 +471,11 @@
     "OSCAR DE VILLODON",
     "OTHAN DE GODREL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -368,7 +501,11 @@
     "JODLEUSE MAG",
     "JEMILLIA BELLA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -391,6 +528,331 @@
     "NICE DREAM MESLOIS",
     "NABUCCO DE RIVIERE",
     "NIKY D'AMOUR"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "15:06",
+   "race": "PRIX DE BAZAS",
+   "race_no": "R4C4",
+   "winner": "LODESTAR",
+   "places": [
+    "LODESTAR",
+    "LASCAR PILE",
+    "KETTINA DU CYGNE"
+   ],
+   "order": [
+    "LODESTAR",
+    "LASCAR PILE",
+    "KETTINA DU CYGNE",
+    "LANNISTER D'AVRIL",
+    "KATANE DU CORTA",
+    "LAIKA DES MARES",
+    "KAZEG TALVA",
+    "KRONOS CAMP",
+    "KISS ME POLE",
+    "KANDEL DE BEYLEV"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "15:42",
+   "race": "PRIX DE VILLEROY",
+   "race_no": "R4C5",
+   "winner": "MEANDRE DE VANDEL",
+   "places": [
+    "MEANDRE DE VANDEL",
+    "MUST DE CHANLECY",
+    "MONACO"
+   ],
+   "order": [
+    "MEANDRE DE VANDEL",
+    "MUST DE CHANLECY",
+    "MONACO",
+    "MAESTRO VET",
+    "MAITRE PAJELO",
+    "MONSTER SPEED",
+    "MUST D'HERMES",
+    "MIKADO GEDE",
+    "MICHIGAN BLUE",
+    "MARECHAL TURGOT"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:18",
+   "race": "PRIX D'ANDERNOS-LES-BAINS",
+   "race_no": "R4C6",
+   "winner": "NOXUS JIEL",
+   "places": [
+    "NOXUS JIEL",
+    "NEO",
+    "NEOH DAIRPET"
+   ],
+   "order": [
+    "NOXUS JIEL",
+    "NEO",
+    "NEOH DAIRPET",
+    "NOBODY KNOWS",
+    "NEW BOOST",
+    "NANGO DU YUCCA",
+    "NOZKAN THOURJAN",
+    "NATIF DE JOUDES"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:49",
+   "race": "PRIX DE LUSSAC",
+   "race_no": "R4C7",
+   "winner": "MILLESIME PIYA",
+   "places": [
+    "MILLESIME PIYA",
+    "MYSTIC HAUFOR",
+    "MAESTRO DE RETZ"
+   ],
+   "order": [
+    "MILLESIME PIYA",
+    "MYSTIC HAUFOR",
+    "MAESTRO DE RETZ",
+    "MISTER DE L'AUMOY",
+    "MANIGOD D'ELLE",
+    "MATRERO",
+    "MERANO BLEU",
+    "MONOGAME"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "17:27",
+   "race": "PRIX DE QUISSAC",
+   "race_no": "R4C8",
+   "winner": "MISS IS DU CANET",
+   "places": [
+    "MISS IS DU CANET",
+    "MARMARA BLEUE",
+    "MY QUEEN DELO"
+   ],
+   "order": [
+    "MISS IS DU CANET",
+    "MARMARA BLEUE",
+    "MY QUEEN DELO",
+    "MARVA KILY",
+    "MISS DU RABUTIN",
+    "MASTERCLASS D'EARL",
+    "MARBELLA TEJY",
+    "MY LADY BLUE",
+    "MERVEILLE",
+    "MICHKA",
+    "MAYA GRIFF",
+    "MARIE JOSE LABELLE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "16:32",
+   "race": "HANDICAP DE MARSEILLE",
+   "race_no": "R5C1",
+   "winner": "HALL OF FAME",
+   "places": [
+    "HALL OF FAME",
+    "BELVEDERE PALACE",
+    "STUNNING ANGEL"
+   ],
+   "order": [
+    "HALL OF FAME",
+    "BELVEDERE PALACE",
+    "STUNNING ANGEL",
+    "DEW POINT",
+    "LOVER SONG",
+    "SILGREYPIT",
+    "SWEEP AWAY",
+    "RESOLUTION",
+    "IRBIS",
+    "BLANC BLEU",
+    "SOAN",
+    "EXPERTISE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "17:06",
+   "race": "PRIX DE L'HIPPODROME DE LA CRAU",
+   "race_no": "R5C2",
+   "winner": "DON FALCO",
+   "places": [
+    "DON FALCO",
+    "COME ALONE",
+    "COTAI HERO"
+   ],
+   "order": [
+    "DON FALCO",
+    "COME ALONE",
+    "COTAI HERO",
+    "SHOWMAN",
+    "CERVARO",
+    "COTE D'OR",
+    "RISKI CHOPE",
+    "NEW WAY BABY",
+    "MONSIEURVALCHOP",
+    "KHABESA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "17:42",
+   "race": "PRIX DE PELISSANNE",
+   "race_no": "R5C3",
+   "winner": "SORAYONAK",
+   "places": [
+    "SORAYONAK",
+    "BAZOUKA",
+    "DEFI"
+   ],
+   "order": [
+    "SORAYONAK",
+    "BAZOUKA",
+    "DEFI",
+    "URSULITE",
+    "MANUIA",
+    "TRUE ALICE",
+    "MISS RETRO",
+    "ZELROMY",
+    "FOX DANCE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "18:13",
+   "race": "PRIX IRISMOND",
+   "race_no": "R5C4",
+   "winner": "ROCK'N LOVE",
+   "places": [
+    "ROCK'N LOVE",
+    "RUE MADON",
+    "PERSIANROMY"
+   ],
+   "order": [
+    "ROCK'N LOVE",
+    "RUE MADON",
+    "PERSIANROMY",
+    "CALICO ROCK",
+    "MAGENTA MELODY",
+    "BRONZE LUCY",
+    "PIYANGO",
+    "NATURALISTE",
+    "MONBOGREK",
+    "LES REGATES",
+    "WARRIOR GAMES"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "18:47",
+   "race": "PRIX HENRI CHAPELLE",
+   "race_no": "R5C5",
+   "winner": "IDAHO JAMES",
+   "places": [
+    "IDAHO JAMES",
+    "CROCUS BORGET",
+    "MAGIC TREVILLE"
+   ],
+   "order": [
+    "IDAHO JAMES",
+    "CROCUS BORGET",
+    "MAGIC TREVILLE",
+    "BAGAZ",
+    "ELUSIVE NELSON",
+    "GOLDEN CITY",
+    "BOSQUET",
+    "BURWASH",
+    "PRINCE LOS",
+    "MARINER BOY"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "19:19",
+   "race": "PRIX DES LECQUES",
+   "race_no": "R5C6",
+   "winner": "KRISS DE VALNOR",
+   "places": [
+    "KRISS DE VALNOR",
+    "BINOTTO",
+    "YELLOW DONUTS"
+   ],
+   "order": [
+    "KRISS DE VALNOR",
+    "BINOTTO",
+    "YELLOW DONUTS",
+    "PLATINIUM STRIKE",
+    "PERLE DE LUNE",
+    "HEAVEN CAN WAIT",
+    "MAMONCEY",
+    "VADAROMA",
+    "SECRETSIRE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "19:51",
+   "race": "PRIX DES SOCIETAIRES",
+   "race_no": "R5C7",
+   "winner": "BOOGIE",
+   "places": [
+    "BOOGIE",
+    "COUPE D'EUROPE",
+    "MAX VERST"
+   ],
+   "order": [
+    "BOOGIE",
+    "COUPE D'EUROPE",
+    "MAX VERST",
+    "CAPMAN FAL",
+    "POUVOIR ROYAL",
+    "USER KINDLY",
+    "CAVANI KAIZEN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "20:21",
+   "race": "PRIX EMILE RIBAL (PRIX DE MIRAMAS)",
+   "race_no": "R5C8",
+   "winner": "LE DOC",
+   "places": [
+    "LE DOC",
+    "CELAGO",
+    "WARHOLM"
+   ],
+   "order": [
+    "LE DOC",
+    "CELAGO",
+    "WARHOLM",
+    "VALDERRAMA",
+    "SPACE GOOD",
+    "MEFIE TOI",
+    "MARIE LA CROIX",
+    "PAS DE VAGUES",
+    "FAITH IN YOU",
+    "NYMPHEAS"
    ],
    "region": "FR"
   }
