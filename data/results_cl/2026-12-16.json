@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "region": "CL",
- "updated": "2026-12-17T01:42:50Z",
+ "updated": "2026-12-17T08:04:07Z",
  "races": [
   {
    "course": "Valparaiso",
@@ -29,7 +29,11 @@
     "TAN ESPECIAL",
     "MURASAME"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -57,7 +61,11 @@
     "SHIVERS",
     "AMIGO CALICHEI"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -83,7 +91,11 @@
     "OMAYGOD",
     "ENCANTO VELOZ"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Valparaiso",
@@ -111,7 +123,11 @@
     "SENORA BERNI",
     "RUNA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
