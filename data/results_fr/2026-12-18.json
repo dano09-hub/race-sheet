@@ -1,0 +1,611 @@
+{
+ "date": "2026-12-18",
+ "region": "FR",
+ "updated": "2026-12-18T17:24:27Z",
+ "races": [
+  {
+   "course": "Deauville",
+   "time": "15:05",
+   "race": "PRIX BILL WILLIAMSON",
+   "race_no": "R1C1",
+   "winner": "DORADO",
+   "places": [
+    "DORADO",
+    "ZODIACO",
+    "ORYA"
+   ],
+   "order": [
+    "DORADO",
+    "ZODIACO",
+    "ORYA",
+    "ZARWALYAH",
+    "SKY DREAM",
+    "SILA MIA",
+    "GARIGA",
+    "FEELGOOD",
+    "IT'S PISTACHIO",
+    "RUN VICTORIA",
+    "STENI"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "15:39",
+   "race": "PRIX DU MERLERAULT",
+   "race_no": "R1C2",
+   "winner": "DRYAS",
+   "places": [
+    "DRYAS",
+    "STORM RUN",
+    "TOLOMEIH"
+   ],
+   "order": [
+    "DRYAS",
+    "STORM RUN",
+    "TOLOMEIH",
+    "HOMBRE VERTICAL",
+    "FOREIGN MINISTER",
+    "CARAMAN",
+    "LAMEGO",
+    "VLATY'LEZ"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "16:13",
+   "race": "PRIX DE LA PLACIERE",
+   "race_no": "R1C3",
+   "winner": "VERITE VRAI",
+   "places": [
+    "VERITE VRAI",
+    "HARMONY IN BLUE",
+    "MAGNA GRACE"
+   ],
+   "order": [
+    "VERITE VRAI",
+    "HARMONY IN BLUE",
+    "MAGNA GRACE",
+    "OLYMPIQUE",
+    "LATISANAH",
+    "PATH OF THE STAR",
+    "TOUNGE",
+    "AUTRICHE",
+    "CHICA LATINA",
+    "YAFTABELLA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "16:48",
+   "race": "PRIX DE BOURGEAUVILLE",
+   "race_no": "R1C4",
+   "winner": "SHIAWASE",
+   "places": [
+    "SHIAWASE",
+    "SIR DAVID",
+    "ALPARSLAN"
+   ],
+   "order": [
+    "SHIAWASE",
+    "SIR DAVID",
+    "ALPARSLAN",
+    "KOHAKOU",
+    "APAX",
+    "CIEL DE PARIS",
+    "MISTER SKETCH",
+    "DURYTHME",
+    "CROWDFUNDING",
+    "LORD BERTIE",
+    "DISTOR",
+    "RASCAL RECKNELL",
+    "BACKES",
+    "MEHMIST",
+    "WAZIERS",
+    "FORZA BELLA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cagnes/mer",
+   "time": "10:51",
+   "race": "PRIX CYBORG",
+   "race_no": "R2C1",
+   "winner": "PERSUASIF",
+   "places": [
+    "PERSUASIF",
+    "SOMMERKONIG",
+    "HUNTIQUE"
+   ],
+   "order": [
+    "PERSUASIF",
+    "SOMMERKONIG",
+    "HUNTIQUE",
+    "NEVADOS",
+    "IRFAN",
+    "ZANZARE'S",
+    "SISKA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cagnes/mer",
+   "time": "11:21",
+   "race": "PRIX ANDRE ADELE",
+   "race_no": "R2C2",
+   "winner": "PANAMA LUX",
+   "places": [
+    "PANAMA LUX",
+    "ANETO",
+    "ARDAGAN"
+   ],
+   "order": [
+    "PANAMA LUX",
+    "ANETO",
+    "ARDAGAN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cagnes/mer",
+   "time": "11:52",
+   "race": "PRIX DU COMTE DE NICE",
+   "race_no": "R2C3",
+   "winner": "NYIRI",
+   "places": [
+    "NYIRI",
+    "STYLE D'EMIRS",
+    "REVE DE PRINCE"
+   ],
+   "order": [
+    "NYIRI",
+    "STYLE D'EMIRS",
+    "REVE DE PRINCE",
+    "VOL D'ARGENT",
+    "GOOD GIRL DE FAUST",
+    "QUONSTANTINE",
+    "BLEKOLINA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cagnes/mer",
+   "time": "12:25",
+   "race": "PRIX DE CARDIFF",
+   "race_no": "R2C4",
+   "winner": "SHINCO DU FICHEAU",
+   "places": [
+    "SHINCO DU FICHEAU",
+    "NOVA SCOTIA",
+    "LERIKA"
+   ],
+   "order": [
+    "SHINCO DU FICHEAU",
+    "NOVA SCOTIA",
+    "LERIKA",
+    "KACOU",
+    "TOUGH TIMES",
+    "LINDA SLIDE",
+    "THE MUST",
+    "HALITE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cagnes/mer",
+   "time": "13:00",
+   "race": "PRIX CAVALU (PRIX WUTZELINE)",
+   "race_no": "R2C5",
+   "winner": "GRANOLA DE MARCE",
+   "places": [
+    "GRANOLA DE MARCE",
+    "NOTRE DECIMA MAS",
+    "NOBLE DE CHOEUR"
+   ],
+   "order": [
+    "GRANOLA DE MARCE",
+    "NOTRE DECIMA MAS",
+    "NOBLE DE CHOEUR",
+    "PINACLE",
+    "LIWOOD",
+    "GWADA CONCEPT",
+    "LIGHT OF MAHAL",
+    "VICENZA",
+    "FORT KNOXS",
+    "LOVE ME TRUE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cagnes/mer",
+   "time": "13:35",
+   "race": "PRIX JEAN-YVES BEAURAIN",
+   "race_no": "R2C6",
+   "winner": "GOLDEN DISC",
+   "places": [
+    "GOLDEN DISC",
+    "MAPREFERENCE ALLEN",
+    "BISTROT PARISIEN"
+   ],
+   "order": [
+    "GOLDEN DISC",
+    "MAPREFERENCE ALLEN",
+    "BISTROT PARISIEN",
+    "RYGIA",
+    "PYRAVOL LAUJAC",
+    "FUJI HANA",
+    "MELODIE DU DOUBS",
+    "OBSTINATION"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cagnes/mer",
+   "time": "14:15",
+   "race": "PRIX PHILIPPE LORAIN",
+   "race_no": "R2C7",
+   "winner": "REGISTER",
+   "places": [
+    "REGISTER",
+    "OPTIMUS",
+    "WISHFUL EYES"
+   ],
+   "order": [
+    "REGISTER",
+    "OPTIMUS",
+    "WISHFUL EYES",
+    "TALGAT",
+    "HASPARREN",
+    "MARIE DES OBEAUX",
+    "HELL STORM",
+    "MAGIC BEDE",
+    "BRANDY CREEK",
+    "WILD FUN",
+    "BELLE ETINCELLE",
+    "FIERTE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "10:32",
+   "race": "PRIX DU TRAINEAU",
+   "race_no": "R3C1",
+   "winner": "JEDUISANT",
+   "places": [
+    "JEDUISANT",
+    "KALINE DU LEVANT",
+    "INDY FOUTEAU"
+   ],
+   "order": [
+    "JEDUISANT",
+    "KALINE DU LEVANT",
+    "INDY FOUTEAU",
+    "JAKOU D'AVEL",
+    "JEROME PICOULERIE",
+    "KLARISSE",
+    "JALANSKI",
+    "KIWI A TROIS",
+    "JOYCE MIKA",
+    "HERMAU DE SUZON",
+    "ILLICO FONTENAILLE",
+    "GOLD DE CHOISEL"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "11:06",
+   "race": "PRIX BAPTISTE FERCHAUD",
+   "race_no": "R3C2",
+   "winner": "LEON DU CLOS",
+   "places": [
+    "LEON DU CLOS",
+    "LIZA FLIGNY",
+    "LIVIA DES LANDES"
+   ],
+   "order": [
+    "LEON DU CLOS",
+    "LIZA FLIGNY",
+    "LIVIA DES LANDES",
+    "LYPHARD DELF",
+    "LOOKING DU CAIEU",
+    "LEGENDE DE VAUVERT",
+    "LAURO FLIGNY",
+    "LOLITA A JOJO"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "11:36",
+   "race": "PRIX DES GUIRLANDES",
+   "race_no": "R3C3",
+   "winner": "NON STOP",
+   "places": [
+    "NON STOP",
+    "NEPAL DES ARRIS",
+    "NAJA DU PONT"
+   ],
+   "order": [
+    "NON STOP",
+    "NEPAL DES ARRIS",
+    "NAJA DU PONT",
+    "NARANJA D'AVRAN",
+    "NAPOLEON DU CAUX",
+    "NEMANIA",
+    "NUALLAN MAYBE",
+    "NANARD AU VENT",
+    "NEW QUILLE WINNER",
+    "NOTRE DAME D'ELCE",
+    "NESMILE DU GOUTIER",
+    "NARA",
+    "NUIT SECRETE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "12:08",
+   "race": "PRIX DE L'HIVER",
+   "race_no": "R3C4",
+   "winner": "MARITZA D'ORION",
+   "places": [
+    "MARITZA D'ORION",
+    "MIDWAY DE BANVILLE",
+    "MARY BEE"
+   ],
+   "order": [
+    "MARITZA D'ORION",
+    "MIDWAY DE BANVILLE",
+    "MARY BEE",
+    "MILOTTE DU HOULBET",
+    "MAUVE DE FLEUR",
+    "MAGNIFIK BOSDARROS",
+    "MELISSE D'ELOGES",
+    "MISS SCARLET",
+    "MARIE D'ATTAQUE",
+    "MISS CHANCE",
+    "MANON DU GOUTIER",
+    "MIRELLA DE LOU"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "12:43",
+   "race": "PRIX DES CADEAUX",
+   "race_no": "R3C5",
+   "winner": "LEWISIA DE LATOM",
+   "places": [
+    "LEWISIA DE LATOM",
+    "LADY D'HELIOS",
+    "LADY DES SOURCES"
+   ],
+   "order": [
+    "LEWISIA DE LATOM",
+    "LADY D'HELIOS",
+    "LADY DES SOURCES",
+    "LAURIANE DU RIED",
+    "LADY DE MELLERAY",
+    "LEGENDE DEL PHEDO",
+    "LINKA D'ADELE",
+    "LEONORA",
+    "LILI DU PRESSOIR",
+    "LILI D'EVAILLES",
+    "LA RIVER D'ECCAM"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "13:19",
+   "race": "PRIX DE LA NEIGE",
+   "race_no": "R3C6",
+   "winner": "LIPTON SPEED",
+   "places": [
+    "LIPTON SPEED",
+    "LOVE FEELING",
+    "LOPIUM PRIOR"
+   ],
+   "order": [
+    "LIPTON SPEED",
+    "LOVE FEELING",
+    "LOPIUM PRIOR",
+    "LUCKY DU MINON",
+    "LORD THOMAS",
+    "LUTIN DE LA BASLE",
+    "LARRY DU DOUBS",
+    "LEWIS GO",
+    "LITTLEKING FOXGLEN",
+    "LIOR DE SASSY"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "13:59",
+   "race": "PRIX DE NOEL",
+   "race_no": "R3C7",
+   "winner": "KING DE DUFA",
+   "places": [
+    "KING DE DUFA",
+    "KALIO DE BRAYE",
+    "KARA DU BELLAY"
+   ],
+   "order": [
+    "KING DE DUFA",
+    "KALIO DE BRAYE",
+    "KARA DU BELLAY",
+    "KAMTCHATKA",
+    "KARAIELLA BOND",
+    "KINGALA",
+    "KECILPOSTE",
+    "KENNEDY TOUCH",
+    "KAISER DE MORTREE",
+    "KIFF DU MANOLET",
+    "KID LEA DRIVER",
+    "KENTUCKY SAM",
+    "KANKAN",
+    "KAVIASE",
+    "KRAC AU VENT",
+    "KEZURA LORRAINE",
+    "KAOLIN DE FONTAINE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Meslay du Maine",
+   "time": "14:32",
+   "race": "PRIX FITECO",
+   "race_no": "R3C8",
+   "winner": "POLEPOSITION",
+   "places": [
+    "POLEPOSITION",
+    "IMPERATUR AM",
+    "GASPARITO"
+   ],
+   "order": [
+    "POLEPOSITION",
+    "IMPERATUR AM",
+    "GASPARITO",
+    "KOMEO DU DOME",
+    "JUBII VANG",
+    "TOUR DE VALLEY",
+    "TRIXWITHTRIMMIX",
+    "HOLLYWOOD TRICK",
+    "ZENATO",
+    "WITHOUT A DOUBT",
+    "GIRL DE L'ETOILE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cabourg",
+   "time": "14:47",
+   "race": "PRIX DES ORTIES",
+   "race_no": "R4C1",
+   "winner": "MISS GRAIGNES",
+   "places": [
+    "MISS GRAIGNES",
+    "MURCIELAGO MIJO",
+    "MAUNY DE PLAY"
+   ],
+   "order": [
+    "MISS GRAIGNES",
+    "MURCIELAGO MIJO",
+    "MAUNY DE PLAY",
+    "MACOE",
+    "MAYA DE LA FYE",
+    "MA BIMBO",
+    "MONALYSA DU ROEN",
+    "MOONDANCE OKINA",
+    "MAMZELLE DREAM",
+    "MAYWENN DU GUERET"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cabourg",
+   "time": "15:20",
+   "race": "PRIX DE VASSY",
+   "race_no": "R4C2",
+   "winner": "MAESTRO DES NOES",
+   "places": [
+    "MAESTRO DES NOES",
+    "MAKAO DE REVE D'OR",
+    "MY HOPE FLIGNY"
+   ],
+   "order": [
+    "MAESTRO DES NOES",
+    "MAKAO DE REVE D'OR",
+    "MY HOPE FLIGNY",
+    "MONTY BOY",
+    "MAGE DES MONTS",
+    "MEC D'ERLANGER",
+    "MIRADOR PLANCHETTE",
+    "MYSTERE DES ARRIS"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cabourg",
+   "time": "15:55",
+   "race": "PRIX DES SAPONAIRES",
+   "race_no": "R4C3",
+   "winner": "KINA FOUTEAU",
+   "places": [
+    "KINA FOUTEAU",
+    "KALOUGA",
+    "KALIE PRIMO"
+   ],
+   "order": [
+    "KINA FOUTEAU",
+    "KALOUGA",
+    "KALIE PRIMO",
+    "KISS ME DU THENNEY",
+    "KIRENE FLASH",
+    "KLOE D'ARRY",
+    "KAI LA SHA",
+    "KAROLINE CADE",
+    "KAZEG TALVA",
+    "KAVALE DU CHATELET",
+    "KADENCE DU RENARD"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cabourg",
+   "time": "16:30",
+   "race": "PRIX DES MUFLIERS",
+   "race_no": "R4C4",
+   "winner": "KOKTAIL LUDOIS",
+   "places": [
+    "KOKTAIL LUDOIS",
+    "KAPORAL GAME",
+    "KOOPER"
+   ],
+   "order": [
+    "KOKTAIL LUDOIS",
+    "KAPORAL GAME",
+    "KOOPER",
+    "KARAMEL DES BOSC",
+    "KOLORADO",
+    "KORTEX",
+    "KADOR DES TITHAIS",
+    "KENAVO PAROYO",
+    "KILLY D'IRATY",
+    "KINGSTON DU BOURG",
+    "KOPEK BOURBON",
+    "KINGSTON DU DOME",
+    "KIKI DU ROC"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cabourg",
+   "time": "17:05",
+   "race": "PRIX DES SILENES",
+   "race_no": "R4C5",
+   "winner": "NALIUS",
+   "places": [
+    "NALIUS",
+    "NOBLE DU CORTA",
+    "NENO KUNJI WIND"
+   ],
+   "order": [
+    "NALIUS",
+    "NOBLE DU CORTA",
+    "NENO KUNJI WIND",
+    "NO LIMIT PEJI",
+    "NEW TOONS",
+    "NARCO KNIGHT",
+    "NEVER ALONE VERTAC",
+    "NEW DEAL PEJI"
+   ],
+   "region": "FR"
+  }
+ ]
+}
