@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "region": "FR",
- "updated": "2026-12-17T21:30:46Z",
+ "updated": "2026-12-18T00:58:57Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -911,7 +911,11 @@
     "NATH SHOW",
     "ARNAGA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -939,7 +943,11 @@
     "AZAMRA",
     "QUIET STRENGTH"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -969,7 +977,11 @@
     "NINAO",
     "FINACRA FAL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -996,7 +1008,11 @@
     "STRONG CROWN",
     "VISTA ALEGRE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -1022,7 +1038,11 @@
     "TINMANDER",
     "TEVERE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
