@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "region": "FR",
- "updated": "2026-12-18T17:24:27Z",
+ "updated": "2026-12-18T21:18:15Z",
  "races": [
   {
    "course": "Deauville",
@@ -27,7 +27,11 @@
     "RUN VICTORIA",
     "STENI"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -50,7 +54,11 @@
     "LAMEGO",
     "VLATY'LEZ"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -75,7 +83,11 @@
     "CHICA LATINA",
     "YAFTABELLA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -106,6 +118,128 @@
     "WAZIERS",
     "FORZA BELLA"
    ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Deauville",
+   "time": "17:23",
+   "race": "PRIX DE SAINT-SAUVEUR-LE-VICOMTE",
+   "race_no": "R1C5",
+   "winner": "HEY JO",
+   "places": [
+    "HEY JO",
+    "INGEBORG",
+    "STRATOVULCANO"
+   ],
+   "order": [
+    "HEY JO",
+    "INGEBORG",
+    "STRATOVULCANO",
+    "ESPARTINAS",
+    "BABADOO",
+    "MERVEILLE",
+    "DREAMFORFUTURE",
+    "LACALAS",
+    "BACHEROVKA",
+    "MACKAYA",
+    "THE TINKER",
+    "FRANCQUEVILLE",
+    "PERCEVAL",
+    "PARVAGE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "18:03",
+   "race": "PRIX DE SAINTE-MARIE DU MONT",
+   "race_no": "R1C6",
+   "winner": "JOUR DE COEUR",
+   "places": [
+    "JOUR DE COEUR",
+    "REDOUTABLE",
+    "AVENUE OF HONOUR"
+   ],
+   "order": [
+    "JOUR DE COEUR",
+    "REDOUTABLE",
+    "AVENUE OF HONOUR",
+    "GRAND MARRAKCHI",
+    "STEEL DRUM",
+    "DONNALUCATA",
+    "LIGHTASS FAL",
+    "DEVIL'STORY",
+    "NOVA DU CHENET",
+    "ORASHI",
+    "FIRST LADY STAR",
+    "WHAKA",
+    "BIG RED SOLO",
+    "NUENCE'K",
+    "LIGHTNING BONNIE",
+    "ALBATH'OR"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "18:36",
+   "race": "PRIX DE SAINT-COME-DU-MONT",
+   "race_no": "R1C7",
+   "winner": "PARISA",
+   "places": [
+    "PARISA",
+    "COUNTRY CLUB",
+    "MANGAS"
+   ],
+   "order": [
+    "PARISA",
+    "COUNTRY CLUB",
+    "MANGAS",
+    "EVEROSE",
+    "SAINT LAURENT",
+    "SFUSATO",
+    "INTRIGUING",
+    "CHARLESTON DANCER",
+    "SPARKS OF LOVE",
+    "LADIES DAY",
+    "DANAFLO",
+    "ANDUGAL",
+    "NOCTURNE BLOU",
+    "VOGUE A L'AME",
+    "DEUX DE COUPE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Deauville",
+   "time": "19:17",
+   "race": "PRIX DE SAINTE-MERE-EGLISE",
+   "race_no": "R1C8",
+   "winner": "MISTER BLACK",
+   "places": [
+    "MISTER BLACK",
+    "CITY SOLACE",
+    "VERNON"
+   ],
+   "order": [
+    "MISTER BLACK",
+    "CITY SOLACE",
+    "VERNON",
+    "BON VIVEUR",
+    "CHILL Y FLAMA",
+    "ZARAMIX",
+    "GIUDICELLA",
+    "WINE PALACE",
+    "BOCCA AL LUPO",
+    "CANENA",
+    "MIA LOT",
+    "SODA ZABEEL",
+    "MIDNIGHT RODEO"
+   ],
    "region": "FR"
   },
   {
@@ -128,7 +262,11 @@
     "ZANZARE'S",
     "SISKA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -146,7 +284,11 @@
     "ANETO",
     "ARDAGAN"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -168,7 +310,11 @@
     "QUONSTANTINE",
     "BLEKOLINA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -191,7 +337,11 @@
     "THE MUST",
     "HALITE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -216,7 +366,11 @@
     "FORT KNOXS",
     "LOVE ME TRUE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -239,7 +393,11 @@
     "MELODIE DU DOUBS",
     "OBSTINATION"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -266,7 +424,11 @@
     "BELLE ETINCELLE",
     "FIERTE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -293,7 +455,11 @@
     "ILLICO FONTENAILLE",
     "GOLD DE CHOISEL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -316,7 +482,11 @@
     "LAURO FLIGNY",
     "LOLITA A JOJO"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -344,7 +514,11 @@
     "NARA",
     "NUIT SECRETE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -371,7 +545,11 @@
     "MANON DU GOUTIER",
     "MIRELLA DE LOU"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -397,7 +575,11 @@
     "LILI D'EVAILLES",
     "LA RIVER D'ECCAM"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -422,7 +604,11 @@
     "LITTLEKING FOXGLEN",
     "LIOR DE SASSY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -454,7 +640,11 @@
     "KEZURA LORRAINE",
     "KAOLIN DE FONTAINE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Meslay du Maine",
@@ -480,7 +670,11 @@
     "WITHOUT A DOUBT",
     "GIRL DE L'ETOILE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -505,7 +699,11 @@
     "MAMZELLE DREAM",
     "MAYWENN DU GUERET"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -528,7 +726,11 @@
     "MIRADOR PLANCHETTE",
     "MYSTERE DES ARRIS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -554,7 +756,11 @@
     "KAVALE DU CHATELET",
     "KADENCE DU RENARD"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -582,7 +788,11 @@
     "KINGSTON DU DOME",
     "KIKI DU ROC"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -604,6 +814,75 @@
     "NARCO KNIGHT",
     "NEVER ALONE VERTAC",
     "NEW DEAL PEJI"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Cabourg",
+   "time": "17:40",
+   "race": "PRIX DU BUIS",
+   "race_no": "R4C6",
+   "winner": "MADO D'AVRIL",
+   "places": [
+    "MADO D'AVRIL",
+    "MINEFIELDS",
+    "MIDI DE GUERINIERE"
+   ],
+   "order": [
+    "MADO D'AVRIL",
+    "MINEFIELDS",
+    "MIDI DE GUERINIERE",
+    "MAHARADJAH ROYAL",
+    "MIL REEF",
+    "MOZART LA LONDE",
+    "MOLITOR FLIGNY"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cabourg",
+   "time": "18:18",
+   "race": "PRIX DES ORMES",
+   "race_no": "R4C7",
+   "winner": "NEW ACTION",
+   "places": [
+    "NEW ACTION",
+    "NON STOP JIHEM",
+    "NINA DU BOCAGE"
+   ],
+   "order": [
+    "NEW ACTION",
+    "NON STOP JIHEM",
+    "NINA DU BOCAGE",
+    "NEMESIA",
+    "NICE GIRL BECO",
+    "NEFERTITI PIYA",
+    "NAILA MUSIC",
+    "NATIVE DU TRIO",
+    "NINA CHARENTAISE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Cabourg",
+   "time": "18:50",
+   "race": "PRIX DES OXALIS",
+   "race_no": "R4C8",
+   "winner": "NAPS",
+   "places": [
+    "NAPS",
+    "NARCISSE TURGOT",
+    "NECTAR AIMEF"
+   ],
+   "order": [
+    "NAPS",
+    "NARCISSE TURGOT",
+    "NECTAR AIMEF",
+    "NEW LOVE STRO"
    ],
    "region": "FR"
   }
