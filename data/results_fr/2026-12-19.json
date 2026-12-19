@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "region": "FR",
- "updated": "2026-12-19T19:57:39Z",
+ "updated": "2026-12-19T22:52:47Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -229,7 +229,11 @@
     "LAPIS LAZULI",
     "MAKE YOUR DAY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -255,7 +259,11 @@
     "KENTUCKY WOOD",
     "KONDOR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -786,7 +794,11 @@
     "DIVINE CHRISNAT",
     "ROOFTOP"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Lyon la Soie",
@@ -810,7 +822,11 @@
     "BOSCO",
     "SARSARA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Lyon la Soie",
@@ -832,7 +848,11 @@
     "BREIZH STORY",
     "TECKABREATH"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Lyon la Soie",
@@ -859,7 +879,11 @@
     "TO BE NICE",
     "PERD PAS L'NORD"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Lyon la Soie",
@@ -886,7 +910,11 @@
     "MY SAGA",
     "LARMES DE JOIE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Lyon la Soie",
@@ -907,7 +935,11 @@
     "MAPAQUITA",
     "LILY DES ROSES"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome du Croise Laroche",
@@ -1117,7 +1149,11 @@
     "HEROS DE BEAUCAMP",
     "KALINA DE LAURIERE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }

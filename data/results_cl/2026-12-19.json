@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "region": "CL",
- "updated": "2026-12-19T19:57:42Z",
+ "updated": "2026-12-19T22:52:52Z",
  "races": [
   {
    "course": "Chile",
@@ -30,7 +30,11 @@
     "CALLAHAN",
     "LA RUMBERA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -58,6 +62,147 @@
     "SHOW ME LOVE",
     "CHARLES EL MEJOR",
     "MI TATA ERIC"
+   ],
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Chile",
+   "time": "19:54",
+   "race": "EARLY GRAY H.",
+   "race_no": "R9C3",
+   "winner": "MINDEN",
+   "places": [
+    "MINDEN",
+    "JASSU",
+    "HARPOON"
+   ],
+   "order": [
+    "MINDEN",
+    "JASSU",
+    "HARPOON",
+    "FRAMING",
+    "HENGROEN",
+    "CONAN DOYLE",
+    "DANGERKAT",
+    "RAIKO",
+    "TWISTED GEM",
+    "SUPER FLY",
+    "REY DE PIURA",
+    "BADBOY",
+    "STRONG DIVA"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "20:23",
+   "race": "PEDROSO H.",
+   "race_no": "R9C4",
+   "winner": "ELEGIDO CON PINZAS",
+   "places": [
+    "ELEGIDO CON PINZAS",
+    "LA MILI",
+    "AIRE DE TIGRE"
+   ],
+   "order": [
+    "ELEGIDO CON PINZAS",
+    "LA MILI",
+    "AIRE DE TIGRE",
+    "PLURAL",
+    "EASY PEASY",
+    "MI NIETO FACUNDO",
+    "AMBROSE",
+    "GUAGUA FELIZ",
+    "TEEN WOLF",
+    "RUBIA MORENA",
+    "VAMO ARRIBA",
+    "SEEKING THE DOLCE",
+    "VALTOR"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "21:02",
+   "race": "SELECCION DE VELOCISTAS S. (GRADE III)",
+   "race_no": "R9C5",
+   "winner": "RIN RIN RA",
+   "places": [
+    "RIN RIN RA",
+    "TATANKA",
+    "HUMOR POLITICO"
+   ],
+   "order": [
+    "RIN RIN RA",
+    "TATANKA",
+    "HUMOR POLITICO",
+    "GOOD RUNNER",
+    "ALARIDO",
+    "RESURGIREMOS",
+    "ZALAVERRY",
+    "THE ARION",
+    "BIEN PLANTAO",
+    "MISTER HIRABOKU",
+    "VAMOS AL NOA NOA",
+    "BEAST MODE",
+    "LUCKY EMPIRE"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "21:32",
+   "race": "SET FOOL H.",
+   "race_no": "R9C6",
+   "winner": "AHORA QUIZAS",
+   "places": [
+    "AHORA QUIZAS",
+    "PARA TI JOACO",
+    "MY RESILIENCE"
+   ],
+   "order": [
+    "AHORA QUIZAS",
+    "PARA TI JOACO",
+    "MY RESILIENCE",
+    "LUCKY BASTA",
+    "INDIAN TIGER",
+    "ANDESITA",
+    "TATUADOR",
+    "DE GAULLE",
+    "HIERRO FUNDIDO",
+    "VAMOS MAQUINA",
+    "PRINCESS ROSE",
+    "KALICHE"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Chile",
+   "time": "22:12",
+   "race": "ST.LEGER S. (GRADE I)",
+   "race_no": "R9C7",
+   "winner": "YO NO VINE A ESTO",
+   "places": [
+    "YO NO VINE A ESTO",
+    "RAVAL",
+    "PEATRES"
+   ],
+   "order": [
+    "YO NO VINE A ESTO",
+    "RAVAL",
+    "PEATRES",
+    "ACURRUCAO",
+    "PILLAN KUTRAL",
+    "A MUCHA HONRA",
+    "LET IT TIZ",
+    "ASTROMELIA",
+    "VOLTAJE",
+    "MORRISON",
+    "LONKO"
    ],
    "region": "CL"
   }
