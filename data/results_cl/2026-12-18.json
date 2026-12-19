@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "region": "CL",
- "updated": "2026-12-19T00:42:52Z",
+ "updated": "2026-12-19T05:55:58Z",
  "races": [
   {
    "course": "Santiago",
@@ -165,7 +165,11 @@
     "GRANDE TUZA",
     "MILENIO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -192,7 +196,11 @@
     "DULCE LUCY",
     "BASTINHO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
