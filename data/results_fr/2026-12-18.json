@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "region": "FR",
- "updated": "2026-12-18T21:18:15Z",
+ "updated": "2026-12-19T00:42:48Z",
  "races": [
   {
    "course": "Deauville",
@@ -151,7 +151,11 @@
     "PERCEVAL",
     "PARVAGE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -182,7 +186,11 @@
     "LIGHTNING BONNIE",
     "ALBATH'OR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -212,7 +220,11 @@
     "VOGUE A L'AME",
     "DEUX DE COUPE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Deauville",
@@ -240,7 +252,11 @@
     "SODA ZABEEL",
     "MIDNIGHT RODEO"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -841,7 +857,11 @@
     "MOZART LA LONDE",
     "MOLITOR FLIGNY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -865,7 +885,11 @@
     "NATIVE DU TRIO",
     "NINA CHARENTAISE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -884,7 +908,11 @@
     "NECTAR AIMEF",
     "NEW LOVE STRO"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }

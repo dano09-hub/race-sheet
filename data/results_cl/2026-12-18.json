@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "region": "CL",
- "updated": "2026-12-18T21:18:17Z",
+ "updated": "2026-12-19T00:42:52Z",
  "races": [
   {
    "course": "Santiago",
@@ -26,7 +26,11 @@
     "KAELTOR",
     "PORTENO GALAN"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -48,7 +52,11 @@
     "JEREZANO",
     "COCHERO DEL DIABLO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -69,7 +77,11 @@
     "ASTRA NOVA",
     "SONRIE"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -97,7 +109,11 @@
     "THITIKUL",
     "GUARDIA MONTADA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -120,6 +136,61 @@
     "ALAIN DELON",
     "RECHAZADO",
     "THE DIFFERENT"
+   ],
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Santiago",
+   "time": "21:30",
+   "race": "VEEDOR S.",
+   "race_no": "R7C6",
+   "winner": "KNESEET",
+   "places": [
+    "KNESEET",
+    "HEROICO",
+    "BESO AL CIELO"
+   ],
+   "order": [
+    "KNESEET",
+    "HEROICO",
+    "BESO AL CIELO",
+    "ANDI",
+    "GOOD FATHER",
+    "JOHNNY DOGS",
+    "COMPLOT",
+    "GRANDE TUZA",
+    "MILENIO"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "22:00",
+   "race": "UKASE H.",
+   "race_no": "R7C7",
+   "winner": "OLIVETTO",
+   "places": [
+    "OLIVETTO",
+    "EL CUYI JOAN",
+    "SULTAN GUERRERO"
+   ],
+   "order": [
+    "OLIVETTO",
+    "EL CUYI JOAN",
+    "SULTAN GUERRERO",
+    "QUERIDA MA",
+    "LA INTIFADA",
+    "SUBI",
+    "KATERYA",
+    "YANE YI",
+    "FELIPHON",
+    "EL ORADOR",
+    "DULCE LUCY",
+    "BASTINHO"
    ],
    "region": "CL"
   }
