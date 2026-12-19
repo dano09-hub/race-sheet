@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "region": "FR",
- "updated": "2026-12-19T16:32:28Z",
+ "updated": "2026-12-19T19:57:39Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -27,7 +27,11 @@
     "MAGIC DE VAUVILLE",
     "MUSTANG HAUFOR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -46,7 +50,11 @@
     "ORIZON",
     "ONYX D'AVRIL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -70,7 +78,11 @@
     "IZIASLAV TEK",
     "CREEK'S NU LOVE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -98,7 +110,11 @@
     "MOANA MESLOISE",
     "MISS MOCCA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -123,7 +139,11 @@
     "GRAHIKA",
     "JAMES OF CARLY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -148,7 +168,11 @@
     "LAREDO BOKO",
     "CELIAZ"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -174,6 +198,63 @@
     "NEVER FORGET",
     "ISMAELE"
    ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:41",
+   "race": "PRIX OSCAR COLLARD",
+   "race_no": "R1C8",
+   "winner": "PANTHERE D'INVERNE",
+   "places": [
+    "PANTHERE D'INVERNE",
+    "LALUNA DES FORGES",
+    "LOUIS VITTON MIJO"
+   ],
+   "order": [
+    "PANTHERE D'INVERNE",
+    "LALUNA DES FORGES",
+    "LOUIS VITTON MIJO",
+    "LUMINOSITY",
+    "MANHATTAN EMGE",
+    "MAGICO DE LOU",
+    "LITTLE BROWN",
+    "LEWIS RIVER",
+    "LIZZANO D'ALOUETTE",
+    "FAR WEST BI",
+    "LAPIS LAZULI",
+    "MAKE YOUR DAY"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "17:14",
+   "race": "PRIX DE CAUMONT",
+   "race_no": "R1C9",
+   "winner": "KAYNE RICHER",
+   "places": [
+    "KAYNE RICHER",
+    "KOQUERY DU BUISSON",
+    "KIFF L'OSEILLE"
+   ],
+   "order": [
+    "KAYNE RICHER",
+    "KOQUERY DU BUISSON",
+    "KIFF L'OSEILLE",
+    "KRONO DU TRIO",
+    "KING FROMENTRO",
+    "KAZAN BEACH",
+    "KART HAUFOR",
+    "KEN FERFAY",
+    "KOCKTAIL WOOD",
+    "KENTUCKY WOOD",
+    "KONDOR"
+   ],
    "region": "FR"
   },
   {
@@ -197,7 +278,11 @@
     "LUNA MAG",
     "LASKA DU LIVIER"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -220,7 +305,11 @@
     "LUTIN D'HERMES",
     "L'ARGENTIN"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -243,7 +332,11 @@
     "JUPITER DU CORTA",
     "KAZAR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -268,7 +361,11 @@
     "IDEAL GREEN",
     "ICARE DES CHAMPS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -298,7 +395,11 @@
     "IPALIO",
     "IRON MESLOIS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -321,7 +422,11 @@
     "NEPTUNE DES ARRIS",
     "NINA ERA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -340,7 +445,11 @@
     "KING MAKER",
     "KING SIZE RENKA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -361,7 +470,11 @@
     "KANSAS QUICK",
     "KANTOR DU VIVIER"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -382,7 +495,11 @@
     "NEW WILL",
     "NEWMAN DU GOUET"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -405,7 +522,11 @@
     "LOKI DE LA BRUNIE AA",
     "FENOMENE D'OC AA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -426,7 +547,11 @@
     "NUPSSA DE MEE",
     "NANA DES BRIERES"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -448,7 +573,11 @@
     "IQUEM D'ERABLE",
     "POP LIGHT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -474,7 +603,11 @@
     "TIME IS MONEY",
     "TROIS DE COEUR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -497,7 +630,11 @@
     "MAJOR STAR",
     "MAISSIGNAC"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -521,7 +658,11 @@
     "SANGRE DE DRAGO",
     "WOOCHAPATONE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pau",
@@ -544,7 +685,11 @@
     "MUSIQUE ROYALE",
     "MESTIVEL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Lyon la Soie",
@@ -574,7 +719,11 @@
     "CHONATA",
     "SAWAF"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Lyon la Soie",
@@ -604,6 +753,160 @@
     "STARECTO",
     "VIZINDI"
    ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Lyon la Soie",
+   "time": "16:18",
+   "race": "PRIX DU SIGNAL",
+   "race_no": "R4C3",
+   "winner": "WALMA",
+   "places": [
+    "WALMA",
+    "OUT OF AFRICA",
+    "MEMPHIS TENNESSEE"
+   ],
+   "order": [
+    "WALMA",
+    "OUT OF AFRICA",
+    "MEMPHIS TENNESSEE",
+    "I AM PARADOU",
+    "ZELMAN",
+    "AVANT NOUS",
+    "SIR WALTER",
+    "NOCE DE RUBIS",
+    "KING OF EYLAU",
+    "TERREDEGUERRE",
+    "IZASTEP",
+    "KHELONYX",
+    "DIVINE CHRISNAT",
+    "ROOFTOP"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Lyon la Soie",
+   "time": "16:57",
+   "race": "PRIX DES CROCUS",
+   "race_no": "R4C4",
+   "winner": "LUCKING",
+   "places": [
+    "LUCKING",
+    "COMTE DE TREVILLE",
+    "WAZEER"
+   ],
+   "order": [
+    "LUCKING",
+    "COMTE DE TREVILLE",
+    "WAZEER",
+    "DAYNIGHT",
+    "FASTLADY",
+    "KHENI CHOP",
+    "ALLA COPPELLA",
+    "BOSCO",
+    "SARSARA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Lyon la Soie",
+   "time": "17:30",
+   "race": "PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE",
+   "race_no": "R4C5",
+   "winner": "WATCHMAN",
+   "places": [
+    "WATCHMAN",
+    "CORBUSIER",
+    "ASIMA"
+   ],
+   "order": [
+    "WATCHMAN",
+    "CORBUSIER",
+    "ASIMA",
+    "JEMAA EL FNA",
+    "BAILA NAK",
+    "BREIZH STORY",
+    "TECKABREATH"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Lyon la Soie",
+   "time": "18:02",
+   "race": "PRIX SIGMARINGEN",
+   "race_no": "R4C6",
+   "winner": "AGNESI",
+   "places": [
+    "AGNESI",
+    "CITOYEN",
+    "LINDEN BLOSSOM"
+   ],
+   "order": [
+    "AGNESI",
+    "CITOYEN",
+    "LINDEN BLOSSOM",
+    "SITULA",
+    "ARTOA",
+    "ANAHEIM",
+    "RODRIGUE",
+    "PULP FICTION",
+    "SECRET QUEEN",
+    "HONEYBLISS",
+    "TO BE NICE",
+    "PERD PAS L'NORD"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Lyon la Soie",
+   "time": "18:34",
+   "race": "PRIX DE L'ELEVAGE DU CENTRE",
+   "race_no": "R4C7",
+   "winner": "MYSTERE DU REPAS",
+   "places": [
+    "MYSTERE DU REPAS",
+    "MALISSA MANS",
+    "LONG JUMP"
+   ],
+   "order": [
+    "MYSTERE DU REPAS",
+    "MALISSA MANS",
+    "LONG JUMP",
+    "LUCKY PRINCE",
+    "MET LA GOMME",
+    "MILASBIE DE PAIX",
+    "LILI WAVE",
+    "LILI BALL",
+    "MARJO",
+    "LATO KALEO",
+    "MY SAGA",
+    "LARMES DE JOIE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Lyon la Soie",
+   "time": "19:06",
+   "race": "PRIX YVECRIQUE",
+   "race_no": "R4C8",
+   "winner": "MODELE ABSOLU",
+   "places": [
+    "MODELE ABSOLU",
+    "ASTRAL DREAM",
+    "EXXPERT"
+   ],
+   "order": [
+    "MODELE ABSOLU",
+    "ASTRAL DREAM",
+    "EXXPERT",
+    "HOTTOT",
+    "MAPAQUITA",
+    "LILY DES ROSES"
+   ],
    "region": "FR"
   },
   {
@@ -625,7 +928,11 @@
     "NEARCO",
     "NARVICK DU VIVIER"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome du Croise Laroche",
@@ -644,7 +951,11 @@
     "MAX DE PEISELS",
     "MAXIM D'HERTALS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome du Croise Laroche",
@@ -668,7 +979,11 @@
     "MAGIC ZIZOU",
     "MY TOP GIFT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome du Croise Laroche",
@@ -693,7 +1008,11 @@
     "KIDS DU BASSIN",
     "KYRIELLE PRINCESSE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome du Croise Laroche",
@@ -717,7 +1036,11 @@
     "NIKITA DE LAURMA",
     "NICOLETTE MESS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome du Croise Laroche",
@@ -736,7 +1059,11 @@
     "MAGENTA",
     "MUSE DE BEYLEV"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome du Croise Laroche",
@@ -760,6 +1087,35 @@
     "MADNESS BUROISE",
     "MALINEJETTE",
     "MUSE DE PHYT'S"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Hippodrome du Croise Laroche",
+   "time": "16:30",
+   "race": "PRIX DE VERLINGHEM",
+   "race_no": "R6C8",
+   "winner": "JULIE DU NORD",
+   "places": [
+    "JULIE DU NORD",
+    "JAZZ OPERA",
+    "KLARISSA"
+   ],
+   "order": [
+    "JULIE DU NORD",
+    "JAZZ OPERA",
+    "KLARISSA",
+    "HOOKER DU PECH",
+    "INCROYABLE TALENT",
+    "IBIS DU LYS",
+    "JULIANO DE GLANE",
+    "IDEALOU",
+    "HEROS DE BEAUCAMP",
+    "KALINA DE LAURIERE"
    ],
    "region": "FR"
   }
