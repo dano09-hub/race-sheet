@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "region": "CL",
- "updated": "2026-12-19T22:52:52Z",
+ "updated": "2026-12-20T01:41:17Z",
  "races": [
   {
    "course": "Chile",
@@ -95,7 +95,11 @@
     "BADBOY",
     "STRONG DIVA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -123,7 +127,11 @@
     "SEEKING THE DOLCE",
     "VALTOR"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -151,7 +159,11 @@
     "BEAST MODE",
     "LUCKY EMPIRE"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -178,7 +190,11 @@
     "PRINCESS ROSE",
     "KALICHE"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chile",
@@ -204,7 +220,11 @@
     "MORRISON",
     "LONKO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
