@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-20",
+ "region": "FR",
+ "updated": "2026-12-20T16:51:34Z",
+ "races": [
+  {
+   "course": "Paris-Vincennes",
+   "time": "12:23",
+   "race": "PRIX UNE DE MAI",
+   "race_no": "R1C1",
+   "winner": "ORIGINE CASTELLE",
+   "places": [
+    "ORIGINE CASTELLE",
+    "OMBRE DU CHOQUEL",
+    "OH FAMILY"
+   ],
+   "order": [
+    "ORIGINE CASTELLE",
+    "OMBRE DU CHOQUEL",
+    "OH FAMILY",
+    "OLGAYA",
+    "OLDHAM",
+    "OASIS DU CHOQUEL",
+    "OLYMPIC JOY",
+    "OBJECTION AR",
+    "ON THE BEACH",
+    "OLIVIA DE MER",
+    "OLYMPE DE BELINE",
+    "OLA VALLIERE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "12:58",
+   "race": "PRIX RFM (PRIX ALBERT RAYON)",
+   "race_no": "R1C2",
+   "winner": "NOIRE INTENSE",
+   "places": [
+    "NOIRE INTENSE",
+    "NAFI DE REVE D'OR",
+    "INTESA EK"
+   ],
+   "order": [
+    "NOIRE INTENSE",
+    "NAFI DE REVE D'OR",
+    "INTESA EK",
+    "NAYA PIYA",
+    "UNDER PRESSURE",
+    "IDRA PAL BAR",
+    "NEUILLY",
+    "NEW WAVE",
+    "NINA TIME",
+    "ICE KILLER GAR"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "13:33",
+   "race": "PRIX DE VINCENNES",
+   "race_no": "R1C3",
+   "winner": "NIKITA DES CHARMES",
+   "places": [
+    "NIKITA DES CHARMES",
+    "NOVA JENILOU",
+    "NUEVO CASH"
+   ],
+   "order": [
+    "NIKITA DES CHARMES",
+    "NOVA JENILOU",
+    "NUEVO CASH",
+    "NINJA DE L'ENVOL",
+    "NINA JAVO",
+    "NYX DE VAL",
+    "NEMESIS DU METZ"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "14:15",
+   "race": "PRIX DE BRIARE",
+   "race_no": "R1C4",
+   "winner": "KHEO VIVANCIERE",
+   "places": [
+    "KHEO VIVANCIERE",
+    "KRYSTAL PIYA",
+    "KARMA POWER"
+   ],
+   "order": [
+    "KHEO VIVANCIERE",
+    "KRYSTAL PIYA",
+    "KARMA POWER",
+    "CALL ME GLEIPNER",
+    "SAVASTANO",
+    "CAMERON",
+    "KISS ME AGAIN",
+    "EXPRESS D'ARC",
+    "KINGEN MEARAS",
+    "KAXIG IN",
+    "MAX OCCAGNES",
+    "KAISER"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "14:51",
+   "race": "PRIX JAG DE BELLOUET-CORNULIER RACES Q1",
+   "race_no": "R1C5",
+   "winner": "MELLOW SPEED",
+   "places": [
+    "MELLOW SPEED",
+    "MALICE CAILLERIE",
+    "MARQUISE DE MAGNY"
+   ],
+   "order": [
+    "MELLOW SPEED",
+    "MALICE CAILLERIE",
+    "MARQUISE DE MAGNY",
+    "MATIGNON",
+    "MISS DES BESACES",
+    "MOLLY MADRIK",
+    "MADEMOISELLE JANE",
+    "MANITAS DE TRUCHON",
+    "MELODY DE VIVOIN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "15:25",
+   "race": "PRIX GENERAL DU POMMEAU",
+   "race_no": "R1C6",
+   "winner": "LE BILLET VERT",
+   "places": [
+    "LE BILLET VERT",
+    "FAWAZ MIL",
+    "FIRST TIME ROC"
+   ],
+   "order": [
+    "LE BILLET VERT",
+    "FAWAZ MIL",
+    "FIRST TIME ROC",
+    "LADY BIRD JENILAT",
+    "LIMONCELLO BOKO",
+    "LEI E BELLA",
+    "FERAHAN AS",
+    "LORD DE LOIRON",
+    "LOTUS GRIFF",
+    "LAGNU MAG",
+    "FLY TOP",
+    "LOUVE DE DAIDOU"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:00",
+   "race": "PRIX BILIBILI-CORNULIER RACES Q2",
+   "race_no": "R1C7",
+   "winner": "L'ECRIN D'OR",
+   "places": [
+    "L'ECRIN D'OR",
+    "LISBONNE DRY",
+    "LIONHEART"
+   ],
+   "order": [
+    "L'ECRIN D'OR",
+    "LISBONNE DRY",
+    "LIONHEART",
+    "LAKANA DE FELLIERE",
+    "LIBERTE DU GOUTIER",
+    "LEMON FLEURY",
+    "LAMBADA DU GOUTIER",
+    "LADY DU CHATELET",
+    "LOUVE DE REVE D'OR",
+    "KOOGOO GAAGAA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:35",
+   "race": "PRIX JEAN DUMOUCH",
+   "race_no": "R1C8",
+   "winner": "KARAMBAR",
+   "places": [
+    "KARAMBAR",
+    "JACKPOT MEARAS",
+    "INDY ROCK"
+   ],
+   "order": [
+    "KARAMBAR",
+    "JACKPOT MEARAS",
+    "INDY ROCK",
+    "ISOFOU DU CHENE",
+    "RIKITA JP",
+    "J'AIME LE FOOT",
+    "GOLD DU RABUTIN",
+    "HE AND ME",
+    "JUSTIN BOLD",
+    "JACK TONIC",
+    "INATO PIERJI",
+    "HUBBLE DU VIVIER"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "10:27",
+   "race": "PRIX DES SUPPORTERS",
+   "race_no": "R4C1",
+   "winner": "KIWI DE CONNEE",
+   "places": [
+    "KIWI DE CONNEE",
+    "KALATHAS DU BOCAGE",
+    "KEMER SI"
+   ],
+   "order": [
+    "KIWI DE CONNEE",
+    "KALATHAS DU BOCAGE",
+    "KEMER SI",
+    "KAOUITO DES GLENAN",
+    "KING DU PRESSOIR",
+    "KONTESSA DREAM",
+    "KELLY BAROQUE",
+    "KANELLE DE TILLARD",
+    "KHALIFE DELALANDE",
+    "KERIDA DE MARZY",
+    "KARISME NAY",
+    "KOQUIN D'AMOUR",
+    "KININE DE MONTCEAU",
+    "KLASSIKA DIDALO",
+    "KOME ON ERCA",
+    "KAZAN DE VANDEL"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "10:59",
+   "race": "PRIX DE LA FORET DU GAVRE",
+   "race_no": "R4C2",
+   "winner": "MAGALIE DU DOLLAR",
+   "places": [
+    "MAGALIE DU DOLLAR",
+    "MAGUEN DAIRPET",
+    "MISTER DU LOISIR"
+   ],
+   "order": [
+    "MAGALIE DU DOLLAR",
+    "MAGUEN DAIRPET",
+    "MISTER DU LOISIR",
+    "MAISY DU DONJON",
+    "MARQUISE DARLING",
+    "MAJOR DE LA BASLE",
+    "MENTION GRAVE",
+    "LASCAUX DU NOYER",
+    "LE COQUIN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "11:31",
+   "race": "PRIX BAR LE JOCKEY - DAMGAN",
+   "race_no": "R4C3",
+   "winner": "NOUGAT ALDO",
+   "places": [
+    "NOUGAT ALDO",
+    "NEW COUET",
+    "NIRVANA D'HELIOS"
+   ],
+   "order": [
+    "NOUGAT ALDO",
+    "NEW COUET",
+    "NIRVANA D'HELIOS",
+    "NACRE GLAM",
+    "NARVAL DU PINAGUET",
+    "NO DOUBT WALLIE",
+    "NUREYEV DES GLENAN",
+    "NASSFELD",
+    "NECTAR DE JANZE",
+    "NIGHT FOR MONEY",
+    "NEYMAR DU POTO"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "12:03",
+   "race": "PRIX ETABLISSEMENT DUBOURG HERBIGNAC",
+   "race_no": "R4C4",
+   "winner": "MUTINE DE L'ITON",
+   "places": [
+    "MUTINE DE L'ITON",
+    "MALICIOSO",
+    "MYSTIC MAN"
+   ],
+   "order": [
+    "MUTINE DE L'ITON",
+    "MALICIOSO",
+    "MYSTIC MAN",
+    "MARIANE SNOB",
+    "MAGIA LA TRIGALE",
+    "MIMOSA DE LARRE",
+    "MISS MAGIQUE",
+    "MUGUET DE MAI",
+    "MAIWENN D'AVEL",
+    "MONDIAL DE FAVEROL",
+    "MYSTERIOUS QUICK"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "12:40",
+   "race": "PRIX LOIC SEROUX",
+   "race_no": "R4C5",
+   "winner": "DAMISELA",
+   "places": [
+    "DAMISELA",
+    "M.T.RAMOS",
+    "JOYAU DE JANZE"
+   ],
+   "order": [
+    "DAMISELA",
+    "M.T.RAMOS",
+    "JOYAU DE JANZE",
+    "IGOLO",
+    "JAGUAR DE VILLETOT",
+    "HASARD BLOND",
+    "JOINT CHIEF",
+    "IN LOVE DE L'ITON",
+    "JAZZMAN IDEF",
+    "JEDEO DES VAUX",
+    "JUNIOR BERDIERE",
+    "JADE DU PARC",
+    "HERCULE DES SABLES"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "13:15",
+   "race": "PRIX SOCIETE DES COURSES DE CARHAIX",
+   "race_no": "R4C6",
+   "winner": "KANSAS DJOB",
+   "places": [
+    "KANSAS DJOB",
+    "KOPA VRIE",
+    "KOMINA"
+   ],
+   "order": [
+    "KANSAS DJOB",
+    "KOPA VRIE",
+    "KOMINA",
+    "KID PARKER",
+    "JOUR ET NUIT",
+    "KATANE DU CORTA",
+    "JOKER DE MARZY",
+    "KANGALA DE FAEL",
+    "KEL AIR D'EOLE",
+    "KING DE GINAI",
+    "KACHA DE L'ITON"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "13:50",
+   "race": "PRIX SOCIETE DES COURSES DE PLOUESCAT",
+   "race_no": "R4C7",
+   "winner": "MON PRESTIGE NEMO",
+   "places": [
+    "MON PRESTIGE NEMO",
+    "MAXIMILIANO DE LOU",
+    "MAYA PONT VAUTIER"
+   ],
+   "order": [
+    "MON PRESTIGE NEMO",
+    "MAXIMILIANO DE LOU",
+    "MAYA PONT VAUTIER",
+    "MAMOUNIA DE LUBLE",
+    "L'INCORRUPTIBLE",
+    "MINUS DE CHENU",
+    "MELISSA MATCH",
+    "MACBETH",
+    "MAGISTRALO BELLO",
+    "MELODY MUSIC",
+    "MAVERICK ELLIS",
+    "MALLAURY D'AVEL"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pontchateau",
+   "time": "14:32",
+   "race": "GRAND PRIX PARIS-TURF",
+   "race_no": "R4C8",
+   "winner": "JALNA DU GERS",
+   "places": [
+    "JALNA DU GERS",
+    "JULIUS ECUS",
+    "JOKER DE LA CRIERE"
+   ],
+   "order": [
+    "JALNA DU GERS",
+    "JULIUS ECUS",
+    "JOKER DE LA CRIERE",
+    "HOKITOLOVE",
+    "GERONIMO MATICA",
+    "HYROPHARE",
+    "JUANA DE SEY",
+    "INTRIGUE DE VIETTE",
+    "HAPPY PACHA",
+    "JEWEL TOUCH",
+    "HIDALGO DE VARENNE",
+    "IZIO D'ECHAL",
+    "GO FAST DE VAINS",
+    "JOLIE QUEEN",
+    "INSTANT D'HAUFOR",
+    "IN LOVE MESLOIS",
+    "HARRYBEAU DE COUET"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "15:08",
+   "race": "PRIX LUDOVIC MICHELON",
+   "race_no": "R5C1",
+   "winner": "NOVA KEN",
+   "places": [
+    "NOVA KEN",
+    "WICKBURY",
+    "AMERICANO"
+   ],
+   "order": [
+    "NOVA KEN",
+    "WICKBURY",
+    "AMERICANO",
+    "SILGREYPIT",
+    "DIRE LA VERITE",
+    "KENZAL",
+    "WELCOME CHARLY",
+    "MOKKA LATTE",
+    "EKTORIA",
+    "ROCQUEMONT",
+    "GLAVIA",
+    "KERNO QUATZ",
+    "MANDEGA",
+    "PEARL SPIRIT"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "15:42",
+   "race": "PRIX MARCEL RECORDIER",
+   "race_no": "R5C2",
+   "winner": "PUMP PUMP CITY",
+   "places": [
+    "PUMP PUMP CITY",
+    "KALIFE ALAPLACE",
+    "MADOUSS"
+   ],
+   "order": [
+    "PUMP PUMP CITY",
+    "KALIFE ALAPLACE",
+    "MADOUSS",
+    "ROSISSIM",
+    "GAMECHANGER",
+    "CANDY CHERIE",
+    "D'ORSAY",
+    "CHARM WRENS",
+    "PORT SANTA PONSA",
+    "SEKKU",
+    "CAPABLE",
+    "BOOMERANG",
+    "MANDOKI",
+    "JOYEUSE DE ROMAY"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "16:19",
+   "race": "PRIX DU VALLON DES AUFFES",
+   "race_no": "R5C3",
+   "winner": "SALALAH",
+   "places": [
+    "SALALAH",
+    "HE TOUCHED ME",
+    "THE DOCTOR"
+   ],
+   "order": [
+    "SALALAH",
+    "HE TOUCHED ME",
+    "THE DOCTOR",
+    "STUNNING HERO",
+    "RUMPLETEAZER",
+    "MERCI ELIE",
+    "SPORT COUPE",
+    "BELL SONG",
+    "SASKATOON",
+    "NOBLE AMBER",
+    "WILD CITY",
+    "VIVE LA REINE",
+    "ALICANTO",
+    "MAIGRET"
+   ],
+   "region": "FR"
+  }
+ ]
+}
