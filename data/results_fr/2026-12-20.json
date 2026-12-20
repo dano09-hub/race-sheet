@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "region": "FR",
- "updated": "2026-12-20T16:51:34Z",
+ "updated": "2026-12-20T20:28:49Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -28,7 +28,11 @@
     "OLYMPE DE BELINE",
     "OLA VALLIERE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -53,7 +57,11 @@
     "NINA TIME",
     "ICE KILLER GAR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -75,7 +83,11 @@
     "NYX DE VAL",
     "NEMESIS DU METZ"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -102,7 +114,11 @@
     "MAX OCCAGNES",
     "KAISER"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -126,7 +142,11 @@
     "MANITAS DE TRUCHON",
     "MELODY DE VIVOIN"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -153,7 +173,11 @@
     "FLY TOP",
     "LOUVE DE DAIDOU"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -178,7 +202,11 @@
     "LOUVE DE REVE D'OR",
     "KOOGOO GAAGAA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -204,6 +232,38 @@
     "JACK TONIC",
     "INATO PIERJI",
     "HUBBLE DU VIVIER"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "17:10",
+   "race": "PRIX JULES LEPENNETIER",
+   "race_no": "R1C9",
+   "winner": "MIRAKALU MANAZIF",
+   "places": [
+    "MIRAKALU MANAZIF",
+    "MANASLU",
+    "MOONWALK D'HERIPRE"
+   ],
+   "order": [
+    "MIRAKALU MANAZIF",
+    "MANASLU",
+    "MOONWALK D'HERIPRE",
+    "MISTRAL DU GOUTIER",
+    "MOHAWK",
+    "MOUFFETARD",
+    "MARILOU",
+    "MARQUETY DE BAILLY",
+    "MUST ATOUT",
+    "MARDOUK DE GODREL",
+    "MEPHISTO DU CLOS",
+    "MAYA DU SURF",
+    "MOSTRA DE BANVILLE"
    ],
    "region": "FR"
   },
@@ -236,7 +296,11 @@
     "KOME ON ERCA",
     "KAZAN DE VANDEL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -260,7 +324,11 @@
     "LASCAUX DU NOYER",
     "LE COQUIN"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -286,7 +354,11 @@
     "NIGHT FOR MONEY",
     "NEYMAR DU POTO"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -312,7 +384,11 @@
     "MONDIAL DE FAVEROL",
     "MYSTERIOUS QUICK"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -340,7 +416,11 @@
     "JADE DU PARC",
     "HERCULE DES SABLES"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -366,7 +446,11 @@
     "KING DE GINAI",
     "KACHA DE L'ITON"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -393,7 +477,11 @@
     "MAVERICK ELLIS",
     "MALLAURY D'AVEL"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -425,7 +513,11 @@
     "IN LOVE MESLOIS",
     "HARRYBEAU DE COUET"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -454,7 +546,11 @@
     "MANDEGA",
     "PEARL SPIRIT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -483,7 +579,11 @@
     "MANDOKI",
     "JOYEUSE DE ROMAY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -511,6 +611,126 @@
     "VIVE LA REINE",
     "ALICANTO",
     "MAIGRET"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "16:52",
+   "race": "PRIX DOMINIQUE GRISONI",
+   "race_no": "R5C4",
+   "winner": "NUEVO QUARTZ",
+   "places": [
+    "NUEVO QUARTZ",
+    "MISTER SOCKS",
+    "JOYPHORIA"
+   ],
+   "order": [
+    "NUEVO QUARTZ",
+    "MISTER SOCKS",
+    "JOYPHORIA",
+    "PIKES PEAK",
+    "THE MAGPIE",
+    "BELLA CRACK",
+    "HUGO CABRET",
+    "RED SCOTCH",
+    "BEL ORIFLAMME"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "17:27",
+   "race": "PRIX DE NOEL",
+   "race_no": "R5C5",
+   "winner": "PARDO BAY",
+   "places": [
+    "PARDO BAY",
+    "KANEWKO",
+    "NATURALISTE"
+   ],
+   "order": [
+    "PARDO BAY",
+    "KANEWKO",
+    "NATURALISTE",
+    "BOY DOCTOBRE",
+    "ROMANCIER NOCTURNE",
+    "LANDMAN",
+    "LOULE",
+    "CHAKILYAH"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "18:02",
+   "race": "PRIX DE BELSUNCE",
+   "race_no": "R5C6",
+   "winner": "AL HABISSET",
+   "places": [
+    "AL HABISSET",
+    "SUN SONG",
+    "LAGOONE CHOPE"
+   ],
+   "order": [
+    "AL HABISSET",
+    "SUN SONG",
+    "LAGOONE CHOPE",
+    "BLANCHE SACREE",
+    "AGOUREIL",
+    "SOUPIR",
+    "READY TO GO",
+    "ALYAQUT"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "18:35",
+   "race": "PRIX HENRI BRUN",
+   "race_no": "R5C7",
+   "winner": "SENORITO",
+   "places": [
+    "SENORITO",
+    "MORPHEWAN",
+    "BREIZH MOON"
+   ],
+   "order": [
+    "SENORITO",
+    "MORPHEWAN",
+    "BREIZH MOON",
+    "GO LOVE",
+    "NOVA HOPE",
+    "BACK TO BLACK",
+    "HUNGRY HEART",
+    "ALTOSTRATUS"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Hippodrome Marseille Pont de Vivaux",
+   "time": "19:06",
+   "race": "PRIX ALFRED RABAUD",
+   "race_no": "R5C8",
+   "winner": "TROPHY WINNER",
+   "places": [
+    "TROPHY WINNER",
+    "DULCINA CHOP",
+    "CANNCITY"
+   ],
+   "order": [
+    "TROPHY WINNER",
+    "DULCINA CHOP",
+    "CANNCITY",
+    "MAX WIN",
+    "ATARA",
+    "MARIBELLA",
+    "SEA JOLIE",
+    "GOODMONT"
    ],
    "region": "FR"
   }
