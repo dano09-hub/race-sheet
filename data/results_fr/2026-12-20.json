@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "region": "FR",
- "updated": "2026-12-20T20:28:49Z",
+ "updated": "2026-12-20T23:50:03Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -265,7 +265,11 @@
     "MAYA DU SURF",
     "MOSTRA DE BANVILLE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pontchateau",
@@ -640,7 +644,11 @@
     "RED SCOTCH",
     "BEL ORIFLAMME"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -663,7 +671,11 @@
     "LOULE",
     "CHAKILYAH"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -686,7 +698,11 @@
     "READY TO GO",
     "ALYAQUT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -709,7 +725,11 @@
     "HUNGRY HEART",
     "ALTOSTRATUS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Hippodrome Marseille Pont de Vivaux",
@@ -732,7 +752,11 @@
     "SEA JOLIE",
     "GOODMONT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
