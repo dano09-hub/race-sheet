@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "region": "CL",
- "updated": "2026-12-21T20:49:18Z",
+ "updated": "2026-12-22T02:33:48Z",
  "races": [
   {
    "course": "Santiago",
@@ -24,7 +24,11 @@
     "AMOR CLANDESTINO",
     "SORRENTO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -47,7 +51,11 @@
     "TATA AMBROSIO",
     "CONSULADO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -66,7 +74,11 @@
     "RICONDITA",
     "YO Y DIEZ MAS"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -88,7 +100,11 @@
     "BESALU",
     "GRAND TOFFEE"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -114,7 +130,11 @@
     "OH QUE NOCHE",
     "KIASTRELO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -138,6 +158,111 @@
     "RITMO SALVAJE",
     "CHICO DEL MONTE",
     "TARTATAN"
+   ],
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Santiago",
+   "time": "20:45",
+   "race": "EL DEBUT POTRANCAS S.",
+   "race_no": "R5C7",
+   "winner": "LA VENIE",
+   "places": [
+    "LA VENIE",
+    "DIABLA DELASFLORES",
+    "PUKI"
+   ],
+   "order": [
+    "LA VENIE",
+    "DIABLA DELASFLORES",
+    "PUKI",
+    "DIANA DOBLE",
+    "TOSSA DE MAR",
+    "DEMASIADO FACIL",
+    "TODAS A JUGAR",
+    "DAWN FLIGHT",
+    "DISCOLA",
+    "MAGARI",
+    "BAR IMPERIO"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "21:15",
+   "race": "VASCO MANOSO H.",
+   "race_no": "R5C8",
+   "winner": "LA FINESSE",
+   "places": [
+    "LA FINESSE",
+    "REY RANGNAR",
+    "JARL"
+   ],
+   "order": [
+    "LA FINESSE",
+    "REY RANGNAR",
+    "JARL",
+    "SISI STAR",
+    "SI TRATO",
+    "COBARON",
+    "TAMO DALEKO",
+    "DOCTORA MILAGRO",
+    "LA BUENA MOZA",
+    "TENGO UN SUENO",
+    "DEBES SOBREVIVIR"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "21:45",
+   "race": "VINCENT MANCINI H.",
+   "race_no": "R5C9",
+   "winner": "LOS MUERMOS",
+   "places": [
+    "LOS MUERMOS",
+    "NOS JUNTO",
+    "JAGER MAISTER"
+   ],
+   "order": [
+    "LOS MUERMOS",
+    "NOS JUNTO",
+    "JAGER MAISTER",
+    "RISBY",
+    "DON MATIAS",
+    "TIENE FUERZA",
+    "SIETE DEL NUEVE",
+    "HARRY GO",
+    "OLD CITY",
+    "LEON DEL VIENTO",
+    "REY ESCOCES"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "22:15",
+   "race": "SPOSITO S.",
+   "race_no": "R5C10",
+   "winner": "BERNARD",
+   "places": [
+    "BERNARD",
+    "RIBEYE",
+    "BRAVO NINO"
+   ],
+   "order": [
+    "BERNARD",
+    "RIBEYE",
+    "BRAVO NINO",
+    "NUNCA PERDONA",
+    "SOS DE BOCA",
+    "YA LO VI",
+    "DON ALTOBELLO",
+    "TOUCHING ME"
    ],
    "region": "CL"
   }
