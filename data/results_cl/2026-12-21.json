@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "region": "CL",
- "updated": "2026-12-22T02:33:48Z",
+ "updated": "2026-12-22T09:31:47Z",
  "races": [
   {
    "course": "Santiago",
@@ -189,7 +189,11 @@
     "MAGARI",
     "BAR IMPERIO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -215,7 +219,11 @@
     "TENGO UN SUENO",
     "DEBES SOBREVIVIR"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -241,7 +249,11 @@
     "LEON DEL VIENTO",
     "REY ESCOCES"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -264,7 +276,11 @@
     "DON ALTOBELLO",
     "TOUCHING ME"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
