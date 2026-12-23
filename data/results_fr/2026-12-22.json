@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "region": "FR",
- "updated": "2026-12-22T23:40:24Z",
+ "updated": "2026-12-23T03:40:11Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -706,7 +706,11 @@
     "MUST BE CRACKERS",
     "REVE DE VIE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Pornichet",
@@ -730,7 +734,11 @@
     "CAZADERO",
     "MY EDEN JAMES"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
