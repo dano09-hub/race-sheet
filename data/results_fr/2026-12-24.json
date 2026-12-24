@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-24",
+ "region": "FR",
+ "updated": "2026-12-24T18:19:27Z",
+ "races": [
+  {
+   "course": "Paris-Vincennes",
+   "time": "11:13",
+   "race": "PRIX DE MIREVAL",
+   "race_no": "R1C1",
+   "winner": "JESOLO",
+   "places": [
+    "JESOLO",
+    "IGOR DU PARC",
+    "JILANZA DU MOULIN"
+   ],
+   "order": [
+    "JESOLO",
+    "IGOR DU PARC",
+    "JILANZA DU MOULIN",
+    "IMPERIALE MIVENCE",
+    "JUST A COUET",
+    "JAGUAR DJOB",
+    "IBIZA DE CONNEE",
+    "HAVRE DE PAIX",
+    "JOBALASKO BLEU",
+    "GENERAL DE CONNEE",
+    "HEROIC DES BOSC"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "11:54",
+   "race": "PRIX DE BLENEAU",
+   "race_no": "R1C2",
+   "winner": "NORRINGTON",
+   "places": [
+    "NORRINGTON",
+    "NORMAN DE BLARY",
+    "NEL DE QUELAINES"
+   ],
+   "order": [
+    "NORRINGTON",
+    "NORMAN DE BLARY",
+    "NEL DE QUELAINES",
+    "NESPO",
+    "NELSON DES DAMES",
+    "NINJA LANDIA",
+    "NUEVO MANNETOT",
+    "NANGO DU YUCCA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "12:30",
+   "race": "PRIX DE MACHILLY",
+   "race_no": "R1C3",
+   "winner": "NO NASDAK TODAY",
+   "places": [
+    "NO NASDAK TODAY",
+    "NEW LOOK VRIE",
+    "NAVAH MERCURY"
+   ],
+   "order": [
+    "NO NASDAK TODAY",
+    "NEW LOOK VRIE",
+    "NAVAH MERCURY",
+    "NOT SKY",
+    "NEWTON CASTELETS",
+    "NEVE LEMAN",
+    "NUAGE D'ENFER",
+    "NEW WAY FOR CLARA"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "13:04",
+   "race": "PRIX DE JABLINES",
+   "race_no": "R1C4",
+   "winner": "NUSCH NOVA",
+   "places": [
+    "NUSCH NOVA",
+    "NOLLY WOOD",
+    "NIGHT SESSION"
+   ],
+   "order": [
+    "NUSCH NOVA",
+    "NOLLY WOOD",
+    "NIGHT SESSION",
+    "NEWZIRA JOSSELYN",
+    "NONNE D'ERABLE",
+    "NEW GRASS",
+    "NICE HEIDY SANTA",
+    "NIKITA DES ARRIS",
+    "NOORDZEE",
+    "NEFERTITI",
+    "NOBLESKA",
+    "NAIADE DE LA NADE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "13:36",
+   "race": "PRIX D'ESTISSAC",
+   "race_no": "R1C5",
+   "winner": "MERVEILLE DU GAZON",
+   "places": [
+    "MERVEILLE DU GAZON",
+    "MARGOT DE BETAN",
+    "MAYA DE CAHOT"
+   ],
+   "order": [
+    "MERVEILLE DU GAZON",
+    "MARGOT DE BETAN",
+    "MAYA DE CAHOT",
+    "MAESTRIA DU PLAIN",
+    "MALAGA TURGOT",
+    "MADONETTE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "14:15",
+   "race": "PRIX DE PLESSE",
+   "race_no": "R1C6",
+   "winner": "JORIA MESLOISE",
+   "places": [
+    "JORIA MESLOISE",
+    "JUMBY BAY",
+    "JALNA GIRL"
+   ],
+   "order": [
+    "JORIA MESLOISE",
+    "JUMBY BAY",
+    "JALNA GIRL",
+    "JOG JELOCA",
+    "JOHORE",
+    "JACINTHE DU BOIRON",
+    "JASPER PIYA",
+    "JAG LUCAXELO",
+    "JOURNAL INTIME",
+    "JADORE D'ISQUES",
+    "JAVA DES AUGERIES",
+    "JEUNE ORANGE COTON",
+    "JOKER D'OCCAGNES",
+    "JAEGER MAN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "14:53",
+   "race": "PRIX DE PONS",
+   "race_no": "R1C7",
+   "winner": "MALIBU",
+   "places": [
+    "MALIBU",
+    "MUST DU BELLAY",
+    "MAESTRO DE BRION"
+   ],
+   "order": [
+    "MALIBU",
+    "MUST DU BELLAY",
+    "MAESTRO DE BRION",
+    "METEOR PIERJI",
+    "MONEY DI MALAVITA",
+    "MADRAS",
+    "MAKIAVEL DE BUSSET",
+    "MADISON DANICA",
+    "MURPHY DU PONCELET",
+    "MAESTRO D'AVEL",
+    "MAESTRO BEHEM",
+    "MAJOR MESLOIS",
+    "MILORD DU LORAULT"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "15:32",
+   "race": "PRIX DE SAINT-AUBIN-LES-ELBEUF",
+   "race_no": "R1C8",
+   "winner": "L'AMOUR",
+   "places": [
+    "L'AMOUR",
+    "LASCAUX",
+    "L'AMOUR D'ETANG"
+   ],
+   "order": [
+    "L'AMOUR",
+    "LASCAUX",
+    "L'AMOUR D'ETANG",
+    "LAKOS DE BERLES",
+    "LOOPING MIL",
+    "LUDO PAROYO",
+    "LOYAL FRIEND",
+    "LOIC D'AVEL",
+    "LOBBY MESLOIS"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "16:08",
+   "race": "PRIX D'AMBOISE",
+   "race_no": "R1C9",
+   "winner": "JAFLOSA GIRL",
+   "places": [
+    "JAFLOSA GIRL",
+    "NIKKI LANE",
+    "ELEONORA GRIF"
+   ],
+   "order": [
+    "JAFLOSA GIRL",
+    "NIKKI LANE",
+    "ELEONORA GRIF",
+    "KALISKANA",
+    "XANTHIS IBIZA",
+    "KASSYA",
+    "DADA DEL RONCO",
+    "ISOLEE DU BOUILLON",
+    "KANDIE D'ORCO",
+    "KAPUSHA MIP",
+    "IROISE DE MADKER"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "10:53",
+   "race": "PRIX PAUL FOURNIER",
+   "race_no": "R2C1",
+   "winner": "MIDLTON DE HOUELLE",
+   "places": [
+    "MIDLTON DE HOUELLE",
+    "UPANISHAD",
+    "NEWAIN"
+   ],
+   "order": [
+    "MIDLTON DE HOUELLE",
+    "UPANISHAD",
+    "NEWAIN",
+    "NEVEU EN BLEU",
+    "NOUVEL ESPOIR",
+    "NIAGARA DES MOTTES"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "11:32",
+   "race": "PRIX FRANCOIS DE JUGE MONTESPIEU",
+   "race_no": "R2C2",
+   "winner": "BARITON DEBELAIR",
+   "places": [
+    "BARITON DEBELAIR",
+    "LE CHARME",
+    "PORZMAN"
+   ],
+   "order": [
+    "BARITON DEBELAIR",
+    "LE CHARME",
+    "PORZMAN",
+    "ST HENRI DETAILLON",
+    "FOLKORIKO",
+    "LE DIVIN",
+    "CARGO DE NUIT",
+    "L AUDACIEUX"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "12:10",
+   "race": "PRIX DE L'ASSOCIATION DES PROPRIETAIRES DU SUD-OUEST",
+   "race_no": "R2C3",
+   "winner": "AFLEURDEPEAU",
+   "places": [
+    "AFLEURDEPEAU",
+    "DIABOLO VERT",
+    "JUSTE PRIX"
+   ],
+   "order": [
+    "AFLEURDEPEAU",
+    "DIABOLO VERT",
+    "JUSTE PRIX",
+    "IVAN DU BERRY",
+    "MENTION SPECIALE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "12:45",
+   "race": "PRIX DE PARDIES",
+   "race_no": "R2C4",
+   "winner": "EXUPERY",
+   "places": [
+    "EXUPERY",
+    "LARZAND",
+    "JINGLE DENUO"
+   ],
+   "order": [
+    "EXUPERY",
+    "LARZAND",
+    "JINGLE DENUO",
+    "HACKER DU BERLAIS",
+    "EL PEDRO",
+    "JOST"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "13:19",
+   "race": "PRIX DE NAVARRENX",
+   "race_no": "R2C5",
+   "winner": "SUN PATH",
+   "places": [
+    "SUN PATH",
+    "JOSHUA GIRL",
+    "FEMME DE COEUR"
+   ],
+   "order": [
+    "SUN PATH",
+    "JOSHUA GIRL",
+    "FEMME DE COEUR",
+    "NASHIRA",
+    "QALABOURDANE",
+    "NOVA MAG"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "13:52",
+   "race": "PRIX ALFONSO DE PORTAGO",
+   "race_no": "R2C6",
+   "winner": "KISS KISS",
+   "places": [
+    "KISS KISS",
+    "JERIKO BOULOISE",
+    "KIRIKOO"
+   ],
+   "order": [
+    "KISS KISS",
+    "JERIKO BOULOISE",
+    "KIRIKOO",
+    "ILTONE",
+    "LUNATIQUE D'AINAY",
+    "LUTECE D'ARTHEL",
+    "KOLOMBIN DES ISLES"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "14:33",
+   "race": "PRIX DE LEMBEYE",
+   "race_no": "R2C7",
+   "winner": "TAFEDNEY",
+   "places": [
+    "TAFEDNEY",
+    "JARAKTAR",
+    "KARAFON"
+   ],
+   "order": [
+    "TAFEDNEY",
+    "JARAKTAR",
+    "KARAFON",
+    "LIGURE",
+    "GRANDBAT",
+    "LA LUNE ROUSSE",
+    "WUTZELITA",
+    "GALET D'OUDAIRIES",
+    "HELSINKI NOLIMIT"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Pau",
+   "time": "15:09",
+   "race": "PRIX DE MONEIN",
+   "race_no": "R2C8",
+   "winner": "NAUGHTY BOY",
+   "places": [
+    "NAUGHTY BOY",
+    "NON SEULEMENT",
+    "NARKIS BALL"
+   ],
+   "order": [
+    "NAUGHTY BOY",
+    "NON SEULEMENT",
+    "NARKIS BALL",
+    "PINZOLO",
+    "MAGISTRAL",
+    "CALESCOVES",
+    "NAUTILUS DU BANCO",
+    "NON NON ET NON",
+    "NUMEROBIS",
+    "ROMANIX"
+   ],
+   "region": "FR"
+  }
+ ]
+}
