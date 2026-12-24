@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "region": "FR",
- "updated": "2026-12-23T23:39:24Z",
+ "updated": "2026-12-24T03:42:58Z",
  "races": [
   {
    "course": "Deauville",
@@ -730,7 +730,11 @@
     "OMAHA DE VAUVILLE",
     "ONE TURGOT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cabourg",
@@ -750,7 +754,11 @@
     "NOUVELLE DU PERCHE",
     "NUIT DES QUERCUS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
