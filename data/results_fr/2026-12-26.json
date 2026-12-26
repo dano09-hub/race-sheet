@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "region": "FR",
- "updated": "2026-12-26T17:20:10Z",
+ "updated": "2026-12-26T20:59:37Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -22,7 +22,11 @@
     "LACLOS",
     "LOVIOU JOSSELYN"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -45,7 +49,11 @@
     "NIKY ELDE",
     "NAMOUR DAB"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -66,7 +74,11 @@
     "HAVANA HEAVEN",
     "FEDE JET"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -95,7 +107,11 @@
     "ILEO PIERJI",
     "IOUPY TOLLEVILLE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -121,7 +137,11 @@
     "KOOL DU CHATELET",
     "KER DE TOUES"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -144,7 +164,11 @@
     "IDYLLE EXPRESS",
     "HORATIUS D'ELA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -169,7 +193,11 @@
     "LORDIUS",
     "LE TOUQUET"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Paris-Vincennes",
@@ -190,6 +218,37 @@
     "MACANA MONNERIE",
     "MOOREA DE CHANLECY",
     "MOSTRA DE CHANLECY"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Paris-Vincennes",
+   "time": "17:10",
+   "race": "PRIX DE CHATEL-CENSOIR",
+   "race_no": "R1C9",
+   "winner": "L'ILE D'HAUFOR",
+   "places": [
+    "L'ILE D'HAUFOR",
+    "LA JOCONDE",
+    "LOLLY STAR"
+   ],
+   "order": [
+    "L'ILE D'HAUFOR",
+    "LA JOCONDE",
+    "LOLLY STAR",
+    "LIGUE MESLOISE",
+    "LADY DUCALE",
+    "LAURA DE TOUCHYVON",
+    "LUCRECE HAUFOR",
+    "LINKIA DES APRES",
+    "LILY POM MIX",
+    "LAZULITE GEDE",
+    "LOUNA D'OR",
+    "L'IDOLE DRY"
    ],
    "region": "FR"
   },
@@ -213,7 +272,11 @@
     "ALPSEE",
     "PETITE VAGABONDE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -238,7 +301,11 @@
     "TSUKI",
     "CELENTA"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -261,7 +328,11 @@
     "RECONNU",
     "ABBAYE GREY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -286,7 +357,11 @@
     "GOLDI",
     "IXIA JODE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -315,7 +390,11 @@
     "ALPENGEIST",
     "EMPRESS STAR"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -341,7 +420,11 @@
     "LA MOMY",
     "JOAO"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -370,7 +453,11 @@
     "JACK OF TRADES",
     "ORANGE VIF"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -399,7 +486,11 @@
     "MONEY MONEY",
     "HAPPY HUNTER"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Graignes",
@@ -422,7 +513,11 @@
     "MAO DU PARC",
     "MEILLEUR KURYS"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Graignes",
@@ -445,7 +540,11 @@
     "MARIT MARIANNE",
     "MAYA DU DOME"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Graignes",
@@ -465,6 +564,126 @@
     "MELOPEE BELLA",
     "MAGIC DE BRICE",
     "MUSTANGA DU NOYER"
+   ],
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Graignes",
+   "time": "17:27",
+   "race": "PRIX OLIVIER PHILIPPE HARAS D'ERABLE",
+   "race_no": "R4C4",
+   "winner": "JELENIA BELLA",
+   "places": [
+    "JELENIA BELLA",
+    "KARAT DEFF",
+    "JAGUAR D'ESCRIT"
+   ],
+   "order": [
+    "JELENIA BELLA",
+    "KARAT DEFF",
+    "JAGUAR D'ESCRIT",
+    "JERRY DE L'ERDRE",
+    "KEIGHT BLESS",
+    "IMOW ROLAU",
+    "JUVAMINE RENARDIER",
+    "JILIKA DU MESLE",
+    "KAPELLA VET",
+    "IOHANNA THIEBEN"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Graignes",
+   "time": "18:02",
+   "race": "PRIX ERNEST LECONTE",
+   "race_no": "R4C5",
+   "winner": "KING MAJANO",
+   "places": [
+    "KING MAJANO",
+    "KAISER LUDOIS",
+    "KADOR DU RABUTIN"
+   ],
+   "order": [
+    "KING MAJANO",
+    "KAISER LUDOIS",
+    "KADOR DU RABUTIN",
+    "KIR DU BOULAY",
+    "KAPRICE D'EVAILLES",
+    "KOPEK BOURBON",
+    "KISS YOU DU VERGER",
+    "KING DE LA COTE",
+    "KAPRICE D'AVRIL",
+    "KERYVON FARM"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Graignes",
+   "time": "18:36",
+   "race": "PRIX DE PONTORSON",
+   "race_no": "R4C6",
+   "winner": "LUCIANO VET",
+   "places": [
+    "LUCIANO VET",
+    "KATE DE LA MOTTE",
+    "LOVAK DE HOUELLE"
+   ],
+   "order": [
+    "LUCIANO VET",
+    "KATE DE LA MOTTE",
+    "LOVAK DE HOUELLE",
+    "LADY MAURE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Graignes",
+   "time": "19:06",
+   "race": "PRIX DE CAVIGNY",
+   "race_no": "R4C7",
+   "winner": "NAPOLEON DU CAUX",
+   "places": [
+    "NAPOLEON DU CAUX",
+    "NUALLAN MAYBE",
+    "NACHO SOUVERAIN"
+   ],
+   "order": [
+    "NAPOLEON DU CAUX",
+    "NUALLAN MAYBE",
+    "NACHO SOUVERAIN",
+    "NIKYSTAR D'AUVRECY",
+    "NALPACINO DREAM",
+    "NO TIME TO DIE",
+    "NICO DE CLAGA",
+    "NEWMAN DE BANVILLE"
+   ],
+   "region": "FR"
+  },
+  {
+   "course": "Graignes",
+   "time": "19:38",
+   "race": "PRIX CHARLES NORMAND",
+   "race_no": "R4C8",
+   "winner": "NIKITA WIT",
+   "places": [
+    "NIKITA WIT",
+    "NINIA DALAMEDA",
+    "NACRE DE FIERVILLE"
+   ],
+   "order": [
+    "NIKITA WIT",
+    "NINIA DALAMEDA",
+    "NACRE DE FIERVILLE",
+    "NIGHT PIYA",
+    "NEIGE DES LANDES",
+    "NARANJA D'AVRAN",
+    "NEFLE D'ERABLE",
+    "NAVIGA DU RIB",
+    "NOGARA DES GLENAN"
    ],
    "region": "FR"
   }
