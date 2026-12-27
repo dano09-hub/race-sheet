@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "region": "FR",
- "updated": "2026-12-26T20:59:37Z",
+ "updated": "2026-12-27T00:33:03Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -250,7 +250,11 @@
     "LOUNA D'OR",
     "L'IDOLE DRY"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Chantilly",
@@ -594,7 +598,11 @@
     "KAPELLA VET",
     "IOHANNA THIEBEN"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Graignes",
@@ -619,7 +627,11 @@
     "KAPRICE D'AVRIL",
     "KERYVON FARM"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Graignes",
@@ -638,7 +650,11 @@
     "LOVAK DE HOUELLE",
     "LADY MAURE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Graignes",
@@ -661,7 +677,11 @@
     "NICO DE CLAGA",
     "NEWMAN DE BANVILLE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Graignes",
@@ -685,7 +705,11 @@
     "NAVIGA DU RIB",
     "NOGARA DES GLENAN"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
