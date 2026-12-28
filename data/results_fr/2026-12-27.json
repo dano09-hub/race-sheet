@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "region": "FR",
- "updated": "2026-12-27T21:54:08Z",
+ "updated": "2026-12-28T01:57:20Z",
  "races": [
   {
    "course": "Paris-Vincennes",
@@ -684,7 +684,11 @@
     "JOLIE MOME CHIC",
     "LA REINE MARGOT"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -707,7 +711,11 @@
     "LEGENDE DU BOULAY",
     "LESLIE JUTH"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Cagnes/mer",
@@ -733,7 +741,11 @@
     "MAGNIFICAT",
     "MALICE BLEUE"
    ],
-   "region": "FR"
+   "region": "FR",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
