@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "region": "CL",
- "updated": "2026-12-28T21:59:31Z",
+ "updated": "2026-12-29T04:11:11Z",
  "races": [
   {
    "course": "Santiago",
@@ -30,7 +30,11 @@
     "PERFECTA ACTITUD",
     "DONNA MARIA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -60,7 +64,11 @@
     "ARYNA",
     "DOLCE NINA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -84,7 +92,11 @@
     "MAKE IT COUNT",
     "RESOLUTIVO"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Santiago",
@@ -112,6 +124,58 @@
     "TOWN OF TREBBI",
     "MI JARDIN",
     "HARRY GO"
+   ],
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
+  },
+  {
+   "course": "Santiago",
+   "time": "22:00",
+   "race": "WEEKEND FUN H.",
+   "race_no": "R5C5",
+   "winner": "SENJUTSU",
+   "places": [
+    "SENJUTSU",
+    "DEAR SISTER",
+    "CLASSIC LIA"
+   ],
+   "order": [
+    "SENJUTSU",
+    "DEAR SISTER",
+    "CLASSIC LIA"
+   ],
+   "region": "CL"
+  },
+  {
+   "course": "Santiago",
+   "time": "22:35",
+   "race": "WHITE LIGHT H.",
+   "race_no": "R5C6",
+   "winner": "UNDER THE LIGHT",
+   "places": [
+    "UNDER THE LIGHT",
+    "ARTHUR SHELBY",
+    "HELLO"
+   ],
+   "order": [
+    "UNDER THE LIGHT",
+    "ARTHUR SHELBY",
+    "HELLO",
+    "ROSY L'AMORE",
+    "SUPER SMASH",
+    "MICCA",
+    "LA LUNA DE TODOS",
+    "EL GRAN SONADOR",
+    "ANTUMBRA",
+    "JE T'AIME",
+    "SISI STAR",
+    "HUMAN SOUL",
+    "SALDO CONTABLE",
+    "SULTAN GUERRERO",
+    "MOMENT OF GET"
    ],
    "region": "CL"
   }
