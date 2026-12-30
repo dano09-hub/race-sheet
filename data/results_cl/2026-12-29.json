@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "region": "CL",
- "updated": "2026-12-30T00:57:51Z",
+ "updated": "2026-12-30T07:44:34Z",
  "races": [
   {
    "course": "Concepcion",
@@ -23,7 +23,11 @@
     "ME ENAMORE DE TI",
     "SHAPOVALOV"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -46,7 +50,11 @@
     "PUMARA",
     "LA RECAUDADORA"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -64,7 +72,11 @@
     "GRAN CALEB",
     "SALTO DE HONOR"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -87,7 +99,11 @@
     "SEKOTI",
     "NEOLIBERAL"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -110,7 +126,11 @@
     "ENGLA",
     "MAKINEN"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   },
   {
    "course": "Concepcion",
@@ -137,7 +157,11 @@
     "MONSITA",
     "SEPTIME"
    ],
-   "region": "CL"
+   "region": "CL",
+   "pick": "",
+   "pick_finish": "",
+   "hit": false,
+   "chance": null
   }
  ]
 }
